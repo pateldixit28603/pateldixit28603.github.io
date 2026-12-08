@@ -175,7 +175,7 @@ html{scroll-padding-top:90px;scroll-behavior:smooth}
 @media(max-width:520px){.pnav .sec{display:none}.pnav .nm{margin-right:auto}}
 </style>
 <header class="pnav glass"><a class="av" href="#top" aria-label="Back to top"><img src="photo.jpg" alt=""></a><span class="nm">Dixit Patel</span><span class="sec mono" id="sec">Intro</span><button class="kb mono" id="kOpen" aria-label="Open command menu">⌘K</button><button class="mb" id="mOpen" aria-label="Open menu" aria-expanded="false">☰</button></header>
-<nav class="menu glass" id="menu" aria-label="Sections"><a href="#now">Now <span class="mono">00</span></a><a href="#work">Work <span class="mono">01</span></a><a href="#projects">Projects <span class="mono">01b</span></a><a href="#flagship">Flagship <span class="mono">02</span></a><a href="#devices">Showcase <span class="mono">03</span></a><a href="#lab">What-if lab <span class="mono">04</span></a><a href="#path">Path <span class="mono">05</span></a><a href="#skills">Tools <span class="mono">06</span></a><a href="#archive">Archive <span class="mono">07</span></a><a href="#contact">Contact <span class="mono">08</span></a></nav>
+<nav class="menu glass" id="menu" aria-label="Sections"><a href="#now">Now <span class="mono">00</span></a><a href="#work">Work <span class="mono">01</span></a><a href="#projects">Projects <span class="mono">01b</span></a><a href="#hackathons">Hackathons <span class="mono">01c</span></a><a href="#flagship">Flagship <span class="mono">02</span></a><a href="#devices">Showcase <span class="mono">03</span></a><a href="#lab">What-if lab <span class="mono">04</span></a><a href="#path">Path <span class="mono">05</span></a><a href="#skills">Tools <span class="mono">06</span></a><a href="#archive">Archive <span class="mono">07</span></a><a href="#contact">Contact <span class="mono">08</span></a></nav>
 
 <main>
 <style>
@@ -454,6 +454,79 @@ html{scroll-padding-top:90px;scroll-behavior:smooth}
   <div id="lpw"></div>
 </div></section>
 <div class="lbx" id="lbx" role="dialog" aria-label="Project image"><button class="lp1" aria-label="Previous image">←</button><img alt=""><button class="lp2" aria-label="Next image">→</button><p></p></div>
+<style>
+.hk{position:relative}
+.hkh{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.8fr);gap:40px;align-items:end;margin-bottom:44px}
+.hkg{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:30px;align-items:start}
+.hkm{display:grid;grid-template-columns:1.4fr 1fr;grid-template-rows:1fr 1fr;gap:12px;height:clamp(380px,42vw,560px)}
+.hkm figure{margin:0;position:relative;border-radius:20px;overflow:hidden;cursor:zoom-in;background:#ddd;box-shadow:0 30px 60px -30px #10103a66}
+.hkm figure:first-child{grid-row:1/3}
+.hkm img{width:100%;height:100%;object-fit:cover;transform:scale(1.08) translateY(var(--py,0px));transition:transform .2s linear,filter .4s}
+.hkm figure:hover img{filter:brightness(1.06)}
+.hkm figcaption{position:absolute;left:12px;bottom:12px;background:#000a;color:#fff;font:500 12px "Geist Mono",ui-monospace,monospace;padding:6px 10px;border-radius:8px;backdrop-filter:blur(6px)}
+.hkc{padding:30px;border-radius:24px}
+.hkc .when{font:500 12.5px "Geist Mono",ui-monospace,monospace;color:var(--mute);text-transform:uppercase;letter-spacing:.06em}
+.hkc h3{font-size:clamp(26px,2.6vw,36px);line-height:1.08;letter-spacing:-.035em;font-weight:600;margin:10px 0 12px}
+.hkc>p{color:var(--mute);font-size:15.5px;line-height:1.6;margin:0 0 18px}
+.hkf{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:0 0 18px}
+.hkf div{padding:14px;border-radius:14px;background:var(--glass);border:1px solid var(--gb)}
+.hkf b{display:block;font-size:14.5px;font-weight:600;margin-bottom:4px}.hkf span{font-size:13px;color:var(--mute);line-height:1.4;display:block}
+.hkt{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px;align-items:center}
+.hkt .hkav{display:inline-flex;align-items:center;gap:8px;padding:6px 12px 6px 6px;border-radius:99px;border:1px solid var(--gb);background:var(--glass);font-size:13.5px}
+.hkt .hkav i{width:26px;height:26px;border-radius:50%;display:grid;place-items:center;font:600 11px Geist;font-style:normal;color:#fff;background:var(--c)}
+.hkt .lb{font:500 12px "Geist Mono",ui-monospace,monospace;color:var(--mute);text-transform:uppercase;letter-spacing:.06em;width:100%}
+.hkk{display:flex;flex-wrap:wrap;gap:7px;margin-bottom:20px}.hkk span{font:500 12.5px "Geist Mono",ui-monospace,monospace;padding:6px 11px;border-radius:99px;border:1px solid var(--gb);background:var(--glass)}
+.hkd{margin-top:34px;display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.3fr);gap:40px;align-items:center}
+.hkd ol{list-style:none;margin:0;padding:0;display:grid;gap:14px;counter-reset:s}
+.hkd li{display:grid;grid-template-columns:44px 1fr;gap:12px;padding:14px;border-radius:16px;transition:background .4s,opacity .4s;opacity:.45;cursor:pointer}
+.hkd li.on{opacity:1;background:var(--glass)}
+.hkd li::before{counter-increment:s;content:"0" counter(s);font:500 13px "Geist Mono",ui-monospace,monospace;color:var(--blue);padding-top:3px}
+.hkd li b{display:block;font-size:17px;font-weight:600;letter-spacing:-.02em}.hkd li span{font-size:14px;color:var(--mute)}
+.hkmp{perspective:1600px}
+.hkmb{transform:rotateX(8deg);transform-origin:50% 100%;transition:transform .8s cubic-bezier(.2,.75,.2,1)}
+.hkmp:hover .hkmb{transform:rotateX(2deg)}
+.hkms{position:relative;border-radius:18px 18px 6px 6px;background:#0c0d10;padding:14px 14px 18px;box-shadow:0 0 0 2px #2b2d33 inset,0 50px 90px -40px #000a}
+.hkms::before{content:"";position:absolute;top:5px;left:50%;width:7px;height:7px;margin-left:-3.5px;border-radius:50%;background:#262830}
+.hkmv{position:relative;aspect-ratio:16/10;border-radius:6px;overflow:hidden;background:#f4f6f8}
+.hkmv img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top;opacity:0;transition:opacity .7s}
+.hkmv img.on{opacity:1}
+.hkmv .hkbar2{position:absolute;left:0;bottom:0;height:3px;background:linear-gradient(90deg,#22c55e,#3b82f6);width:0}
+.hkmbb{height:16px;margin:0 -5%;border-radius:0 0 16px 16px;background:linear-gradient(#c9ccd2,#8d9097);position:relative}
+.hkmbb::before{content:"";position:absolute;left:50%;top:0;width:18%;height:6px;margin-left:-9%;border-radius:0 0 8px 8px;background:#a5a8ae}
+@media(max-width:960px){.hkh,.hkg,.hkd{grid-template-columns:1fr}.hkm{height:auto;grid-template-columns:1fr 1fr;grid-template-rows:auto}.hkm figure{aspect-ratio:4/3}.hkm figure:first-child{grid-column:1/3;grid-row:auto}}
+</style>
+<section class="band hk" id="hackathons" data-s="Hackathons"><div class="wrap">
+  <div class="hkh"><div><span class="eye mono">Hackathons · from LinkedIn</span><h2>One day. <b>One working AI assistant.</b></h2></div>
+  <p class="lede" style="margin:0">At the Caterpal Technologies Hackathon our team of four took an idea to a live demo in a single day: an AI assistant that helps people plan and order catering by simply asking.</p></div>
+  <div class="hkg">
+    <div class="hkm" id="hkm"></div>
+    <article class="hkc glass">
+      <span class="when">March 7, 2025 · Pace University, Seidenberg · New York</span>
+      <h3>CaterPal Assistant</h3>
+      <p>An AI chatbot for online food and catering orders, built on the OpenAI API. It answers questions about menus, pricing and policies, collects event details, and recommends packages that fit the guest count, diet and budget.</p>
+      <div class="hkf">
+        <div><b>Quick answers</b><span>Menus, pricing, delivery and cancellation policies</span></div>
+        <div><b>Service options</b><span>Catering packages and customization</span></div>
+        <div><b>Decision support</b><span>Personalized recommendations from preferences</span></div>
+        <div><b>Context-aware</b><span>Remembers the event: date, size, veg and non-veg split</span></div>
+      </div>
+      <div class="hkt"><span class="lb">Team of four</span>
+        <span class="hkav"><i style="--c:#2445d6">DP</i>Dixit Patel</span><span class="hkav"><i style="--c:#0f7b6c">RD</i>Ruturaj Dixit</span><span class="hkav"><i style="--c:#7c3aed">UY</i>Utkarsh Yadav</span><span class="hkav"><i style="--c:#c2410c">AB</i>Aditya Bhuran</span></div>
+      <div class="hkk"><span>Python</span><span>OpenAI API</span><span>NLP</span><span>Web app</span><span>Prompt design</span></div>
+      <div class="lpl"><a class="pri" style="--acc:#16a34a" href="https://github.com/pateldixit28603/Caterpal-Technology-Ai-Bot" target="_blank" rel="noopener">Code on GitHub ↗</a><a href="https://www.linkedin.com/in/dixitjayeshpatel/recent-activity/all/" target="_blank" rel="noopener">LinkedIn post ↗</a></div>
+    </article>
+  </div>
+  <div class="hkd">
+    <ol id="hks">
+      <li class="on" data-i="0"><div><b>Welcome screen</b><span>Quick actions, saved preferences and popular cuisines.</span></div></li>
+      <li data-i="1"><div><b>Start a conversation</b><span>The assistant greets the customer and asks what they need.</span></div></li>
+      <li data-i="2"><div><b>Understand the event</b><span>"Catering for 20 people, 10 veg, 10 non-veg": it asks for date, time and address.</span></div></li>
+      <li data-i="3"><div><b>Recommend and confirm</b><span>Two priced menu options, then the order is confirmed.</span></div></li>
+    </ol>
+    <div class="hkmp"><div class="hkmb"><div class="hkms"><div class="hkmv" id="hkmv"><img src="hack/app-home.webp" alt="CaterPal Assistant welcome screen" class="on"><img src="hack/app-chat.webp" alt="CaterPal Assistant greeting the user" loading="lazy"><img src="hack/app-order.webp" alt="CaterPal Assistant asking for event details" loading="lazy"><img src="hack/app-options.webp" alt="CaterPal Assistant recommending two priced menu options" loading="lazy"><i class="hkbar2" id="hkbar"></i></div></div><div class="hkmbb"></div></div></div>
+  </div>
+</div></section>
+
 
 <style>
 .fh{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:40px;align-items:end}
@@ -990,7 +1063,7 @@ addEventListener('scroll',()=>{const h=document.documentElement,p=h.scrollTop/(h
  setMode(0)})();
 
 /* ask (AI) */
-const FACTS=`LinkedIn projects: (1) Downstream, High-Hazard Dam Risk Platform (Sep 2026–present): full-stack geospatial app on the USACE National Inventory of Dams, 16,323 high-hazard dams, ZIP/city search, transparent 0–100 screening score, state dashboards, dam profiles, CSV export, downstream river tracing on the USGS network with 2020 Census residents; found 2,633 poor/unsatisfactory, 3,595 unrated, 2,464 without an emergency action plan; Python ETL, PostgreSQL+PostGIS, FastAPI, d3.js, Docker, GitHub Actions, pytest. (2) Step-free Reachability Analysis, NYC Subway (Aug 2026–present): 17,556 journeys between 133 accessible stations, 5 chokepoints, Euclid Av severs 1,750 journeys; Python, GitHub Pages, MTA elevator feed archived every 15 minutes. Skills also include AWS EC2, S3, EBS, EFS, Lambda, CloudFront, API Gateway, KMS, RDS, DynamoDB, CloudTrail, VPC, ECS/EKS, WAF, Route 53, SQL query tuning, partitioning and indexing, Google Cloud. Dixit Jayesh Patel, New York. Data Analyst Intern at Aspire High Youth Development Inc. (May 2025–present): participant data system on Airtable + Looker Studio with role-based access; consolidates Google Forms and Excel into master datasets; Power BI dashboards and Six Pillars KPI scorecard; labelled synthetic test data; grant reporting. Python Developer, Brainy Beam Technologies, Ahmedabad (Jan 2023–Apr 2024): backend for a student academic app — API integration, OTP login, 10+ account features. Data Science & ML Intern, STYPIX (Jun–Jul 2022): cleaned 50,000+ record stock dataset, regression models 70–75% accuracy. MS Computer Science (Data Science), Pace University, May 2026, GPA 3.8. B.Tech Computer Engineering, Silver Oak University, May 2024, GPA 3.81. AWS Solutions Architect – Associate (issued Apr 6, 2025), AWS Cloud Practitioner (issued Mar 23, 2025), both valid to Apr 2028. Projects: Step-Free Reachability Analysis of NYC Subway — 17,556 journeys between 133 step-free stations, five chokepoints, GitHub Actions archiving elevator outages every 15 min; CampusKart capstone (ER models, UML, Jenkins CI/CD on AWS EC2); QuickQuest LangChain RAG over PDFs with OpenAI and a vector DB; Credit Card Power BI dashboard surfacing 28.8% weekly revenue growth; Prajna open-source AI answer engine (live at prajna-ai-search.onrender.com) that pulls open data from Wikipedia, OpenAlex, arXiv and Hacker News, ranks it and writes answers with NVIDIA NIM; Downstream dam-risk open-data site. Skills: Python (Pandas, NumPy, scikit-learn), SQL, MySQL, MongoDB, Airtable, Hadoop, Hive, Power BI (DAX), Looker Studio, Excel, Chart.js, Java, C++, JavaScript, Node.js, AWS (S3, RDS, EC2, Lambda, API Gateway, IAM, CloudFormation), Jenkins, Git, Jira, XGBoost, NLP, LangChain, RAG, OpenAI API. English and Hindi. Open to Data Analyst roles. Volunteer Editor with the Creative Studio at Google Developer Groups (GDG) NYC since 2024: edits podcast and interview episodes and reviews captions and on-screen text; Creative Studio volunteer at DevFest NYC 2025 at Google NYC, St. John's Terminal, on October 3, 2025. Other credentials: AWS Educate Introduction to Generative AI and Machine Learning Foundations (Mar 2025); LinkedIn Learning: Advanced SQL for Query Tuning and Performance Optimization, Artificial Intelligence for Cybersecurity, Cybersecurity with Cloud Computing, Design a Compelling Presentation (Mar 2025); Google Data Analytics Professional Certificate, Coursera (Sep 2023); Forage job simulations: Quantium Data Analytics, Tata Group Data Visualisation, British Airways Data Science, J.P. Morgan Software Engineering (Sep 2024); Pace University INSPIRE professional readiness program (Oct 2024). Email dixit2862003@gmail.com. LinkedIn: linkedin.com/in/dixitjayeshpatel.`;
+const FACTS=`Hackathon: Caterpal Technologies Hackathon, March 7, 2025, at Pace University Seidenberg, New York. Team of four (Dixit Patel, Ruturaj Dixit, Utkarsh Yadav, Aditya Bhuran) built CaterPal Assistant, an AI chatbot for online food and catering orders using Python and the OpenAI API: answers about menus, pricing and policies, catering packages, personalized recommendations, context-aware event details. Code: github.com/pateldixit28603/Caterpal-Technology-Ai-Bot. LinkedIn projects: (1) Downstream, High-Hazard Dam Risk Platform (Sep 2026–present): full-stack geospatial app on the USACE National Inventory of Dams, 16,323 high-hazard dams, ZIP/city search, transparent 0–100 screening score, state dashboards, dam profiles, CSV export, downstream river tracing on the USGS network with 2020 Census residents; found 2,633 poor/unsatisfactory, 3,595 unrated, 2,464 without an emergency action plan; Python ETL, PostgreSQL+PostGIS, FastAPI, d3.js, Docker, GitHub Actions, pytest. (2) Step-free Reachability Analysis, NYC Subway (Aug 2026–present): 17,556 journeys between 133 accessible stations, 5 chokepoints, Euclid Av severs 1,750 journeys; Python, GitHub Pages, MTA elevator feed archived every 15 minutes. Skills also include AWS EC2, S3, EBS, EFS, Lambda, CloudFront, API Gateway, KMS, RDS, DynamoDB, CloudTrail, VPC, ECS/EKS, WAF, Route 53, SQL query tuning, partitioning and indexing, Google Cloud. Dixit Jayesh Patel, New York. Data Analyst Intern at Aspire High Youth Development Inc. (May 2025–present): participant data system on Airtable + Looker Studio with role-based access; consolidates Google Forms and Excel into master datasets; Power BI dashboards and Six Pillars KPI scorecard; labelled synthetic test data; grant reporting. Python Developer, Brainy Beam Technologies, Ahmedabad (Jan 2023–Apr 2024): backend for a student academic app — API integration, OTP login, 10+ account features. Data Science & ML Intern, STYPIX (Jun–Jul 2022): cleaned 50,000+ record stock dataset, regression models 70–75% accuracy. MS Computer Science (Data Science), Pace University, May 2026, GPA 3.8. B.Tech Computer Engineering, Silver Oak University, May 2024, GPA 3.81. AWS Solutions Architect – Associate (issued Apr 6, 2025), AWS Cloud Practitioner (issued Mar 23, 2025), both valid to Apr 2028. Projects: Step-Free Reachability Analysis of NYC Subway — 17,556 journeys between 133 step-free stations, five chokepoints, GitHub Actions archiving elevator outages every 15 min; CampusKart capstone (ER models, UML, Jenkins CI/CD on AWS EC2); QuickQuest LangChain RAG over PDFs with OpenAI and a vector DB; Credit Card Power BI dashboard surfacing 28.8% weekly revenue growth; Prajna open-source AI answer engine (live at prajna-ai-search.onrender.com) that pulls open data from Wikipedia, OpenAlex, arXiv and Hacker News, ranks it and writes answers with NVIDIA NIM; Downstream dam-risk open-data site. Skills: Python (Pandas, NumPy, scikit-learn), SQL, MySQL, MongoDB, Airtable, Hadoop, Hive, Power BI (DAX), Looker Studio, Excel, Chart.js, Java, C++, JavaScript, Node.js, AWS (S3, RDS, EC2, Lambda, API Gateway, IAM, CloudFormation), Jenkins, Git, Jira, XGBoost, NLP, LangChain, RAG, OpenAI API. English and Hindi. Open to Data Analyst roles. Volunteer Editor with the Creative Studio at Google Developer Groups (GDG) NYC since 2024: edits podcast and interview episodes and reviews captions and on-screen text; Creative Studio volunteer at DevFest NYC 2025 at Google NYC, St. John's Terminal, on October 3, 2025. Other credentials: AWS Educate Introduction to Generative AI and Machine Learning Foundations (Mar 2025); LinkedIn Learning: Advanced SQL for Query Tuning and Performance Optimization, Artificial Intelligence for Cybersecurity, Cybersecurity with Cloud Computing, Design a Compelling Presentation (Mar 2025); Google Data Analytics Professional Certificate, Coursera (Sep 2023); Forage job simulations: Quantium Data Analytics, Tata Group Data Visualisation, British Airways Data Science, J.P. Morgan Software Engineering (Sep 2024); Pace University INSPIRE professional readiness program (Oct 2024). Email dixit2862003@gmail.com. LinkedIn: linkedin.com/in/dixitjayeshpatel.`;
 const FAQ=[[/aws|cloud/i,'AWS Certified Solutions Architect – Associate (Apr 2025) and Cloud Practitioner (Mar 2025), both verified on Credly, plus Jenkins CI/CD on EC2.'],[/power ?bi|dashboard|kpi/i,'Power BI with DAX and Looker Studio — including a Six Pillars KPI scorecard at Aspire High and a credit card dashboard that surfaced 28.8% weekly revenue growth.'],[/subway|mta|step|project/i,'The NYC step-free analysis: 17,556 journeys between 133 step-free stations, five chokepoints identified.'],[/hire|role|open|job/i,'Yes — open to Data Analyst roles. Email dixit2862003@gmail.com.'],[/python|sql/i,'Python (Pandas, NumPy, scikit-learn) and SQL across MySQL, MongoDB and Hive.']];
 let sample=null;(window.claude?claude.use('sample'):Promise.resolve(null)).then(s=>sample=s).catch(()=>{});
 let busy=false;
@@ -1429,6 +1502,27 @@ dial.addEventListener('click',()=>goT(tg+1));
   if(hero&&scrollY<H*1.3){const p=Math.min(1,scrollY/H);hero.style.transform=`translateY(${p*70}px) scale(${1-p*.07})`;hero.style.opacity=(1-p*.75).toFixed(3)}
   requestAnimationFrame(loop)};
  if(!reduce)loop();else{fl&&fl.style.setProperty('--k',0)}}
+/* hackathons */
+(()=>{const HP=[['hack/present.webp','Presenting the core features'],['hack/team.webp','Hackathon teams at Pace University'],['hack/conclusion.webp','Our team at the conclusion']];
+ const m=$('#hkm');if(!m)return;m.innerHTML=HP.map((h,i)=>`<figure data-k="${i}"><img src="${h[0]}" alt="${esc(h[1])}" loading="lazy" decoding="async"><figcaption>${esc(h[1])}</figcaption></figure>`).join('');
+ const all=[...HP,['hack/app-home.webp','CaterPal Assistant: welcome screen'],['hack/app-chat.webp','CaterPal Assistant: greeting'],['hack/app-order.webp','CaterPal Assistant: event details'],['hack/app-options.webp','CaterPal Assistant: priced menu options']];
+ const L=$('#lbx'),LI=L.querySelector('img'),LP=L.querySelector('p');let li=0,mine=false;
+ const setL=i=>{li=(i+all.length)%all.length;LI.src=all[li][0];LI.alt=all[li][1];LP.textContent=`${all[li][1]} · ${li+1} / ${all.length}`};
+ m.addEventListener('click',e=>{const f=e.target.closest('figure');if(!f)return;mine=true;setL(+f.dataset.k);L.classList.add('on')});
+ $('#hkmv').addEventListener('click',()=>{mine=true;setL(3+cur);L.classList.add('on')});
+ L.querySelector('.lp1').addEventListener('click',e=>{if(mine){e.stopImmediatePropagation();setL(li-1)}},true);
+ L.querySelector('.lp2').addEventListener('click',e=>{if(mine){e.stopImmediatePropagation();setL(li+1)}},true);
+ addEventListener('keydown',e=>{if(!mine||!L.classList.contains('on'))return;if(e.key==='ArrowRight'){e.stopImmediatePropagation();setL(li+1)}if(e.key==='ArrowLeft'){e.stopImmediatePropagation();setL(li-1)}},true);
+ new MutationObserver(()=>{if(!L.classList.contains('on'))mine=false}).observe(L,{attributes:true,attributeFilter:['class']});
+ const ims=$$('#hkmv img'),st=$$('#hks li'),bar=$('#hkbar');let cur=0,t0=performance.now(),vis=false;const DUR=3600;
+ const show=i=>{cur=i;ims.forEach((x,k)=>x.classList.toggle('on',k===i));st.forEach((x,k)=>x.classList.toggle('on',k===i));t0=performance.now()};
+ st.forEach((s,i)=>s.addEventListener('click',()=>show(i)));
+ new IntersectionObserver(es=>vis=es[0].isIntersecting,{threshold:.2}).observe($('#hkmv'));
+ const fs=$$('#hkm img');
+ (function lp(now){if(vis&&!reduce&&!document.hidden){const k=(now-t0)/DUR;bar.style.width=Math.min(1,k)*100+'%';if(k>=1)show((cur+1)%ims.length)}
+  if(!reduce){const r=m.getBoundingClientRect();if(r.bottom>0&&r.top<innerHeight){const p=(r.top+r.height/2-innerHeight/2)/innerHeight;fs.forEach((f,i)=>f.style.setProperty('--py',(p*(i?-26:-40)).toFixed(1)+'px'))}}
+  requestAnimationFrame(lp)})(performance.now());
+})();
 /* archive */
 const AR=[['Data','Downstream: Dam Risk Platform','16,323 high-hazard dams; ZIP search, 0–100 screening score, downstream river tracing.','https://claude.ai/artifact/8U2CQCHc9m6f9KKKnV4srr'],['Data','Step-Free Reachability','17,556 journeys, 133 stations, 5 chokepoints; outage archive every 15 min.'],['Data','Aspire High Data System','Airtable + Looker Studio + Power BI across seven program streams.'],['BI','Credit Card Dashboard','SQL to Power BI; 28.8% weekly revenue growth insight.'],['AI','QuickQuest','LangChain RAG over PDF knowledge bases with OpenAI and a vector DB.'],['AI','Prajna AI Search','Open-source AI answer engine with sources.','https://prajna-ai-search.onrender.com'],['Web','Downstream','High-hazard dams upstream of your home, from the National Inventory of Dams.','https://github.com/pateldixit28603/downstream'],['Web','Aspire High Website','Public site and staff portal on GitHub Pages.','https://pateldixit28603.github.io/aspire-high'],['Coursework','CampusKart','Full-stack marketplace; Jenkins CI/CD on AWS EC2.'],['ML','Stock Forecasting','50,000+ records; regression models at 70–75% accuracy.']];
 const AC=['All','Data','BI','AI','Web','ML','Coursework'];let ac='All';
@@ -1733,7 +1827,7 @@ if(!reduce){const split=el=>{const walk=n=>{[...n.childNodes].forEach(c=>{if(c.n
  const hs=$$('main h2').filter(h=>!h.closest('.jr'));hs.forEach(split);
  const io2=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add(e.target.tagName==='H2'?'rv-in':'in');io2.unobserve(e.target)}}),{threshold:.15,rootMargin:'0px 0px -8% 0px'});
  hs.forEach(h=>io2.observe(h));
- const groups=['main section:not(#top):not(#flagship) .lede','.nowp','.nowl','.fan','.lpc','.skm>div','.aws','.qt','.pc','.fs>div','.ft>div','.arow','.tl details','.steps2','.lab .net','.lab .side','.cz>div:first-child','.ccards','.skh','.box','.dial'];
+ const groups=['.hkc','.hkd li','.mbp','main section:not(#top):not(#flagship) .lede','.nowp','.nowl','.fan','.lpc','.skm>div','.aws','.qt','.pc','.fs>div','.ft>div','.arow','.tl details','.steps2','.lab .net','.lab .side','.cz>div:first-child','.ccards','.skh','.box','.dial'];
  groups.forEach(sel=>$$(sel).forEach((el,k)=>{el.classList.add('rvc');el.style.transitionDelay=(k%6*.07)+'s';io2.observe(el)}));
  setTimeout(()=>$$('.rvc').forEach(el=>{if(el.getBoundingClientRect().top<innerHeight)el.classList.add('in')}),1600)}
 /* hero orbs parallax */
