@@ -175,7 +175,7 @@ html{scroll-padding-top:90px;scroll-behavior:smooth}
 @media(max-width:520px){.pnav .sec{display:none}.pnav .nm{margin-right:auto}}
 </style>
 <header class="pnav glass"><a class="av" href="#top" aria-label="Back to top"><img src="photo.jpg" alt=""></a><span class="nm">Dixit Patel</span><span class="sec mono" id="sec">Intro</span><button class="kb mono" id="kOpen" aria-label="Open command menu">⌘K</button><button class="mb" id="mOpen" aria-label="Open menu" aria-expanded="false">☰</button></header>
-<nav class="menu glass" id="menu" aria-label="Sections"><a href="#work">Work <span class="mono">01</span></a><a href="#flagship">Flagship <span class="mono">02</span></a><a href="#devices">Showcase <span class="mono">03</span></a><a href="#lab">What-if lab <span class="mono">04</span></a><a href="#path">Path <span class="mono">05</span></a><a href="#skills">Tools <span class="mono">06</span></a><a href="#archive">Archive <span class="mono">07</span></a><a href="#contact">Contact <span class="mono">08</span></a></nav>
+<nav class="menu glass" id="menu" aria-label="Sections"><a href="#work">Work <span class="mono">01</span></a><a href="#projects">Projects <span class="mono">01b</span></a><a href="#flagship">Flagship <span class="mono">02</span></a><a href="#devices">Showcase <span class="mono">03</span></a><a href="#lab">What-if lab <span class="mono">04</span></a><a href="#path">Path <span class="mono">05</span></a><a href="#skills">Tools <span class="mono">06</span></a><a href="#archive">Archive <span class="mono">07</span></a><a href="#contact">Contact <span class="mono">08</span></a></nav>
 
 <main>
 <style>
@@ -380,6 +380,54 @@ html{scroll-padding-top:90px;scroll-behavior:smooth}
   <div class="car" id="car"></div>
   <div class="cnav"><button id="cP" aria-label="Previous project">←</button><button id="cN" aria-label="Next project">→</button></div>
 </div></section>
+
+<style>
+.lp .lph{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.8fr);gap:40px;align-items:end;margin-bottom:46px}
+.lpc{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:44px;align-items:start;padding:34px;border-radius:28px;margin-bottom:34px;position:relative;overflow:hidden}
+.lpc.rv{grid-template-columns:minmax(0,1fr) minmax(0,1.25fr)}.lpc.rv .lpv{order:2}
+.lpc::before{content:"";position:absolute;inset:-40% -20% auto auto;width:60%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,var(--acc,#2445d6) 0,transparent 65%);opacity:.13;pointer-events:none}
+.lpv{perspective:1400px;position:sticky;top:110px}
+.lpf{border-radius:16px;overflow:hidden;background:#0d0f14;box-shadow:0 40px 80px -30px #0008,0 0 0 1px var(--line);transform:rotateX(var(--rx,4deg)) rotateY(var(--ry,-6deg));transform-style:preserve-3d;transition:transform .5s cubic-bezier(.2,.75,.2,1)}
+.lpf .bar{display:flex;gap:6px;align-items:center;padding:9px 12px;background:#181b22;color:#9aa0ad;font:500 11.5px "Geist Mono",ui-monospace,monospace}
+.lpf .bar i{width:9px;height:9px;border-radius:50%;background:#ff5f57}.lpf .bar i:nth-child(2){background:#febc2e}.lpf .bar i:nth-child(3){background:#28c840}
+.lpf .bar span{margin-left:10px;flex:1;background:#0d0f14;border-radius:6px;padding:4px 10px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.lpm{position:relative;aspect-ratio:16/10;background:#e9ebee;cursor:zoom-in}
+.lpm img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;opacity:0;transform:scale(1.03);transition:opacity .6s,transform .9s}
+.lpm img.on{opacity:1;transform:none}
+.lpm .cap{position:absolute;left:12px;bottom:12px;background:#000b;color:#fff;font:500 12px "Geist Mono",ui-monospace,monospace;padding:6px 10px;border-radius:8px;backdrop-filter:blur(6px)}
+.lpt{display:flex;gap:10px;margin-top:16px;overflow-x:auto;padding-bottom:4px}
+.lpt button{flex:0 0 92px;height:60px;border-radius:10px;overflow:hidden;border:2px solid transparent;padding:0;background:#e9ebee;cursor:pointer;opacity:.6;transition:.25s}
+.lpt button img{width:100%;height:100%;object-fit:cover;object-position:top}
+.lpt button[aria-pressed=true]{border-color:var(--acc,#2445d6);opacity:1;transform:translateY(-3px)}
+.lpd .when{font:500 12.5px "Geist Mono",ui-monospace,monospace;color:var(--mute);text-transform:uppercase;letter-spacing:.06em}
+.lpd h3{font-size:clamp(28px,3vw,40px);line-height:1.05;letter-spacing:-.035em;margin:10px 0 14px;font-weight:600}
+.lpd>p{color:var(--mute);font-size:16px;line-height:1.6;margin:0 0 20px}
+.lps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:0 0 20px}
+.lps div{padding:14px;border-radius:14px;background:var(--glass);border:1px solid var(--gb)}
+.lps strong{display:block;font:500 24px/1 "Geist Mono",ui-monospace,monospace;letter-spacing:-.04em;color:var(--acc,var(--ink))}
+.lps span{display:block;margin-top:6px;font-size:12.5px;color:var(--mute);line-height:1.35}
+.lpd ul{margin:0 0 20px;padding-left:18px;color:var(--ink);font-size:15px;line-height:1.55}.lpd li{margin:5px 0}
+.lpk{display:flex;flex-wrap:wrap;gap:7px;margin-bottom:22px}
+.lpk span{font:500 12.5px "Geist Mono",ui-monospace,monospace;padding:6px 11px;border-radius:99px;border:1px solid var(--gb);background:var(--glass)}
+.lpl{display:flex;flex-wrap:wrap;gap:10px}
+.lpl a{display:inline-flex;align-items:center;gap:8px;padding:11px 18px;border-radius:99px;text-decoration:none;font-weight:600;font-size:14.5px;border:1px solid var(--gb);color:var(--ink);transition:.25s}
+.lpl a.pri{background:var(--acc,#2445d6);border-color:transparent;color:#fff}
+.lpl a:hover{transform:translateY(-2px)}
+.lpn{font-size:13px;color:var(--mute);margin-top:14px;font-style:italic}
+.lbx{position:fixed;inset:0;z-index:300;background:#000e;display:none;align-items:center;justify-content:center;padding:4vw;cursor:zoom-out}
+.lbx.on{display:flex}.lbx img{max-width:100%;max-height:86vh;border-radius:12px;box-shadow:0 30px 90px #000}
+.lbx p{position:absolute;bottom:3vh;left:0;right:0;text-align:center;color:#ddd;font:500 13px "Geist Mono",ui-monospace,monospace}
+.lbx button{position:absolute;top:50%;transform:translateY(-50%);width:50px;height:50px;border-radius:50%;border:1px solid #fff4;background:#fff1;color:#fff;font-size:20px;cursor:pointer}
+.lbx .lp1{left:2vw}.lbx .lp2{right:2vw}
+@media(max-width:960px){.lpv{position:static}.lp .lph,.lpc,.lpc.rv{grid-template-columns:1fr}.lpc.rv .lpv{order:0}.lpc{padding:20px}}
+@media(max-width:520px){.lps{grid-template-columns:1fr 1fr}}
+</style>
+<section class="band lp" id="projects" data-s="Projects"><div class="wrap">
+  <div class="lph"><div><span class="eye mono">Projects · as listed on LinkedIn</span><h2>Public data, <b>hard questions.</b></h2></div>
+  <p class="lede" style="margin:0">Two independent builds on federal and city open data. Each starts with a question the official metric does not answer, and ends with a tool anyone can use.</p></div>
+  <div id="lpw"></div>
+</div></section>
+<div class="lbx" id="lbx" role="dialog" aria-label="Project image"><button class="lp1" aria-label="Previous image">←</button><img alt=""><button class="lp2" aria-label="Next image">→</button><p></p></div>
 
 <style>
 .fh{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:40px;align-items:end}
@@ -710,7 +758,7 @@ html{scroll-padding-top:90px;scroll-behavior:smooth}
 <style>
 .sk{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:30px;align-items:center;margin-top:40px}
 .skh{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap}
-.box{position:relative;height:420px;border-radius:20px;overflow:hidden;touch-action:none;user-select:none}
+.box{position:relative;height:480px;border-radius:20px;overflow:hidden;touch-action:none;user-select:none}
 .tc2{position:absolute;left:0;top:0;padding:8px 14px;border-radius:99px;color:#fff;font:600 14px Geist;white-space:nowrap;cursor:grab;will-change:transform;transition:outline-color .3s;outline:3px solid transparent;outline-offset:2px}
 .tc2.hot{outline-color:var(--blue)}.tc2:active{cursor:grabbing}
 .bxc{position:absolute;top:12px;right:12px;display:flex;gap:6px;z-index:2}.bxc button{width:38px;height:38px;border-radius:50%;border:1px solid var(--line);background:var(--card)}
@@ -724,12 +772,32 @@ html{scroll-padding-top:90px;scroll-behavior:smooth}
 @media(max-width:860px){.sk{grid-template-columns:1fr}.box{height:360px}}
 </style>
 <section class="band" id="skills" data-s="Tools"><div class="wrap">
-  <div class="skh"><div><span class="eye mono">Tools</span><h2>Tools I reach for. <b>Grab one.</b></h2></div><p class="lede" style="max-width:36ch;margin:0">My working kit, one group at a time. Pick a tool up and throw it.</p></div>
+  <div class="skh"><div><span class="eye mono">Skills · 8 groups · 79 skills</span><h2>Skills I ship with. <b>Grab one.</b></h2></div><p class="lede" style="max-width:38ch;margin:0">Throw the chips around, watch the dial cycle through each group, then see the full matrix below.</p></div>
   <div class="sk">
     <div class="box glass" id="box" aria-label="Tool chips you can drag and throw"><span class="bxh mono">Drag · throw · stack</span><div class="bxc"><button id="bxP" aria-label="Pause">❚❚</button><button id="bxR" aria-label="Drop again">↻</button></div></div>
-    <div class="dial" id="dial"><svg viewBox="0 0 400 400" id="dsv"></svg><div class="ctr"><small class="mono">Now turning</small><strong id="tName">Data</strong><small class="mono" id="tCnt">1 / 6</small></div></div>
+    <div class="dial" id="dial"><svg viewBox="0 0 400 400" id="dsv"></svg><div class="ctr"><small class="mono">Now turning</small><strong id="tName">Data</strong><small class="mono" id="tCnt">1 / 8</small></div></div>
   </div>
+
+  <div class="skm" id="skm"></div>
+  <div class="aws glass"><div class="awh"><span class="eye mono">Verified on LinkedIn · AWS Solutions Architect Associate + Cloud Practitioner</span><strong>24 AWS services, <b>certified.</b></strong></div><div class="awr" id="awr"></div></div>
 </div></section>
+<style>
+.skm{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:40px}
+.skm>div{padding:20px;border-radius:18px;background:var(--glass);border:1px solid var(--gb);transition:transform .3s,box-shadow .3s;position:relative;overflow:hidden}
+.skm>div::after{content:"";position:absolute;left:0;top:0;height:3px;width:var(--w,40%);background:var(--c);border-radius:0 3px 3px 0;transition:width .9s cubic-bezier(.2,.75,.2,1)}
+.skm>div:hover{transform:translateY(-4px);box-shadow:0 24px 50px -28px var(--c)}.skm>div:hover::after{width:100%}
+.skm h4{margin:0 0 4px;font-size:17px;font-weight:600;letter-spacing:-.02em;display:flex;justify-content:space-between;align-items:baseline}
+.skm h4 small{font:500 12px "Geist Mono",ui-monospace,monospace;color:var(--mute)}
+.skm p{margin:0 0 12px;font-size:13px;color:var(--mute);line-height:1.45}
+.skm .ch{display:flex;flex-wrap:wrap;gap:6px}.skm .ch span{font:500 12px "Geist Mono",ui-monospace,monospace;padding:5px 9px;border-radius:8px;background:color-mix(in srgb,var(--c) 12%,transparent);color:var(--ink)}
+.aws{margin-top:18px;padding:22px;border-radius:20px;overflow:hidden}
+.awh{display:flex;justify-content:space-between;gap:20px;align-items:baseline;flex-wrap:wrap;margin-bottom:16px}.awh strong{font-size:22px;letter-spacing:-.03em;font-weight:600}
+.awr{display:flex;gap:8px;width:max-content;animation:awm 60s linear infinite}.aws:hover .awr{animation-play-state:paused}
+.awr span{font:500 13px "Geist Mono",ui-monospace,monospace;padding:8px 13px;border-radius:10px;border:1px solid #ff990055;background:#ff99000f;white-space:nowrap}
+@keyframes awm{to{transform:translateX(-50%)}}
+@media(max-width:1060px){.skm{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){.skm{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){.awr{animation:none;flex-wrap:wrap;width:auto}}
+</style>
 
 <style>
 .arow{display:grid;grid-template-columns:130px minmax(0,1fr) minmax(0,1.3fr) auto;gap:20px;align-items:center;padding:20px 4px;border-bottom:1px solid var(--line);transition:padding .25s,background .25s}
@@ -887,7 +955,7 @@ addEventListener('scroll',()=>{const h=document.documentElement,p=h.scrollTop/(h
  setMode(0)})();
 
 /* ask (AI) */
-const FACTS=`Dixit Jayesh Patel, New York. Data Analyst Intern at Aspire High Youth Development Inc. (May 2025–present): participant data system on Airtable + Looker Studio with role-based access; consolidates Google Forms and Excel into master datasets; Power BI dashboards and Six Pillars KPI scorecard; labelled synthetic test data; grant reporting. Python Developer, Brainy Beam Technologies, Ahmedabad (Jan 2023–Apr 2024): backend for a student academic app — API integration, OTP login, 10+ account features. Data Science & ML Intern, STYPIX (Jun–Jul 2022): cleaned 50,000+ record stock dataset, regression models 70–75% accuracy. MS Computer Science (Data Science), Pace University, May 2026, GPA 3.8. B.Tech Computer Engineering, Silver Oak University, May 2024, GPA 3.81. AWS Solutions Architect – Associate (issued Apr 6, 2025), AWS Cloud Practitioner (issued Mar 23, 2025), both valid to Apr 2028. Projects: Step-Free Reachability Analysis of NYC Subway — 17,556 journeys between 133 step-free stations, five chokepoints, GitHub Actions archiving elevator outages every 15 min; CampusKart capstone (ER models, UML, Jenkins CI/CD on AWS EC2); QuickQuest LangChain RAG over PDFs with OpenAI and a vector DB; Credit Card Power BI dashboard surfacing 28.8% weekly revenue growth; Prajna open-source AI answer engine (live at prajna-ai-search.onrender.com) that pulls open data from Wikipedia, OpenAlex, arXiv and Hacker News, ranks it and writes answers with NVIDIA NIM; Downstream dam-risk open-data site. Skills: Python (Pandas, NumPy, scikit-learn), SQL, MySQL, MongoDB, Airtable, Hadoop, Hive, Power BI (DAX), Looker Studio, Excel, Chart.js, Java, C++, JavaScript, Node.js, AWS (S3, RDS, EC2, Lambda, API Gateway, IAM, CloudFormation), Jenkins, Git, Jira, XGBoost, NLP, LangChain, RAG, OpenAI API. English and Hindi. Open to Data Analyst roles. Volunteer Editor with the Creative Studio at Google Developer Groups (GDG) NYC since 2024: edits podcast and interview episodes and reviews captions and on-screen text; Creative Studio volunteer at DevFest NYC 2025 at Google NYC, St. John's Terminal, on October 3, 2025. Other credentials: AWS Educate Introduction to Generative AI and Machine Learning Foundations (Mar 2025); LinkedIn Learning: Advanced SQL for Query Tuning and Performance Optimization, Artificial Intelligence for Cybersecurity, Cybersecurity with Cloud Computing, Design a Compelling Presentation (Mar 2025); Google Data Analytics Professional Certificate, Coursera (Sep 2023); Forage job simulations: Quantium Data Analytics, Tata Group Data Visualisation, British Airways Data Science, J.P. Morgan Software Engineering (Sep 2024); Pace University INSPIRE professional readiness program (Oct 2024). Email dixit2862003@gmail.com. LinkedIn: linkedin.com/in/dixitjayeshpatel.`;
+const FACTS=`LinkedIn projects: (1) Downstream, High-Hazard Dam Risk Platform (Sep 2026–present): full-stack geospatial app on the USACE National Inventory of Dams, 16,323 high-hazard dams, ZIP/city search, transparent 0–100 screening score, state dashboards, dam profiles, CSV export, downstream river tracing on the USGS network with 2020 Census residents; found 2,633 poor/unsatisfactory, 3,595 unrated, 2,464 without an emergency action plan; Python ETL, PostgreSQL+PostGIS, FastAPI, d3.js, Docker, GitHub Actions, pytest. (2) Step-free Reachability Analysis, NYC Subway (Aug 2026–present): 17,556 journeys between 133 accessible stations, 5 chokepoints, Euclid Av severs 1,750 journeys; Python, GitHub Pages, MTA elevator feed archived every 15 minutes. Skills also include AWS EC2, S3, EBS, EFS, Lambda, CloudFront, API Gateway, KMS, RDS, DynamoDB, CloudTrail, VPC, ECS/EKS, WAF, Route 53, SQL query tuning, partitioning and indexing, Google Cloud. Dixit Jayesh Patel, New York. Data Analyst Intern at Aspire High Youth Development Inc. (May 2025–present): participant data system on Airtable + Looker Studio with role-based access; consolidates Google Forms and Excel into master datasets; Power BI dashboards and Six Pillars KPI scorecard; labelled synthetic test data; grant reporting. Python Developer, Brainy Beam Technologies, Ahmedabad (Jan 2023–Apr 2024): backend for a student academic app — API integration, OTP login, 10+ account features. Data Science & ML Intern, STYPIX (Jun–Jul 2022): cleaned 50,000+ record stock dataset, regression models 70–75% accuracy. MS Computer Science (Data Science), Pace University, May 2026, GPA 3.8. B.Tech Computer Engineering, Silver Oak University, May 2024, GPA 3.81. AWS Solutions Architect – Associate (issued Apr 6, 2025), AWS Cloud Practitioner (issued Mar 23, 2025), both valid to Apr 2028. Projects: Step-Free Reachability Analysis of NYC Subway — 17,556 journeys between 133 step-free stations, five chokepoints, GitHub Actions archiving elevator outages every 15 min; CampusKart capstone (ER models, UML, Jenkins CI/CD on AWS EC2); QuickQuest LangChain RAG over PDFs with OpenAI and a vector DB; Credit Card Power BI dashboard surfacing 28.8% weekly revenue growth; Prajna open-source AI answer engine (live at prajna-ai-search.onrender.com) that pulls open data from Wikipedia, OpenAlex, arXiv and Hacker News, ranks it and writes answers with NVIDIA NIM; Downstream dam-risk open-data site. Skills: Python (Pandas, NumPy, scikit-learn), SQL, MySQL, MongoDB, Airtable, Hadoop, Hive, Power BI (DAX), Looker Studio, Excel, Chart.js, Java, C++, JavaScript, Node.js, AWS (S3, RDS, EC2, Lambda, API Gateway, IAM, CloudFormation), Jenkins, Git, Jira, XGBoost, NLP, LangChain, RAG, OpenAI API. English and Hindi. Open to Data Analyst roles. Volunteer Editor with the Creative Studio at Google Developer Groups (GDG) NYC since 2024: edits podcast and interview episodes and reviews captions and on-screen text; Creative Studio volunteer at DevFest NYC 2025 at Google NYC, St. John's Terminal, on October 3, 2025. Other credentials: AWS Educate Introduction to Generative AI and Machine Learning Foundations (Mar 2025); LinkedIn Learning: Advanced SQL for Query Tuning and Performance Optimization, Artificial Intelligence for Cybersecurity, Cybersecurity with Cloud Computing, Design a Compelling Presentation (Mar 2025); Google Data Analytics Professional Certificate, Coursera (Sep 2023); Forage job simulations: Quantium Data Analytics, Tata Group Data Visualisation, British Airways Data Science, J.P. Morgan Software Engineering (Sep 2024); Pace University INSPIRE professional readiness program (Oct 2024). Email dixit2862003@gmail.com. LinkedIn: linkedin.com/in/dixitjayeshpatel.`;
 const FAQ=[[/aws|cloud/i,'AWS Certified Solutions Architect – Associate (Apr 2025) and Cloud Practitioner (Mar 2025), both verified on Credly, plus Jenkins CI/CD on EC2.'],[/power ?bi|dashboard|kpi/i,'Power BI with DAX and Looker Studio — including a Six Pillars KPI scorecard at Aspire High and a credit card dashboard that surfaced 28.8% weekly revenue growth.'],[/subway|mta|step|project/i,'The NYC step-free analysis: 17,556 journeys between 133 step-free stations, five chokepoints identified.'],[/hire|role|open|job/i,'Yes — open to Data Analyst roles. Email dixit2862003@gmail.com.'],[/python|sql/i,'Python (Pandas, NumPy, scikit-learn) and SQL across MySQL, MongoDB and Hive.']];
 let sample=null;(window.claude?claude.use('sample'):Promise.resolve(null)).then(s=>sample=s).catch(()=>{});
 let busy=false;
@@ -1191,7 +1259,7 @@ const TL=[
 $('#tl').innerHTML=TL.map((t,i)=>`<details ${i===0?'open':''}><summary><span class="d mono">${t.d}</span><h3>${esc(t.t)} <span class="o">· ${esc(t.o)}</span></h3><span class="pl">+</span></summary><ul>${t.b.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></details>`).join('');
 
 /* tools: falling chips + dial */
-const TG=[['Data',['Python','Pandas','NumPy','SQL','ETL']],['Databases',['MySQL','MongoDB','Airtable','Hadoop','Hive']],['BI',['Power BI','DAX','Looker Studio','Excel','Chart.js']],['Cloud',['AWS S3','EC2','Lambda','RDS','IAM']],['DevOps',['Jenkins','GitHub Actions','Git','Jira','Agile']],['AI',['LangChain','RAG','OpenAI API','XGBoost','scikit-learn']]];
+const TG=[['Data',['Python','Pandas','NumPy','SQL','ETL pipelines','Data cleaning']],['Databases',['PostgreSQL','PostGIS','MySQL','MongoDB','DynamoDB','Airtable']],['BI & Viz',['Power BI','DAX','Looker Studio','Excel','d3.js','Chart.js']],['Cloud',['AWS EC2','S3','Lambda','RDS','VPC','Google Cloud']],['DevOps',['Docker','GitHub Actions','Jenkins','Git','CI/CD','Jira']],['AI / ML',['scikit-learn','XGBoost','LangChain','RAG','OpenAI API','Forecasting']],['Web & APIs',['FastAPI','REST APIs','JavaScript','three.js','pytest','HTML/CSS']],['Geo & Graph',['GeoJSON','Graph analysis','GTFS','Census data','USGS hydrography','Leaflet']]];
 const PAL=['#1b1c20','#2445d6','#0f7b6c','#c2410c','#7c3aed','#b45309','#be185d','#0369a1','#3f6212'];
 const box=$('#box');let chips=[],bxRun=true,bxOn=false,grab=null,tg=0;
 function dropAll(){box.querySelectorAll('.tc2').forEach(c=>c.remove());const W=box.clientWidth;chips=[];
@@ -1222,8 +1290,66 @@ function goT(n){tg=(n+TG.length)%TG.length;$('#tName').textContent=TG[tg][0];$('
 goT(0);let tPause=false;setInterval(()=>{if(!tPause&&!reduce&&!document.body.classList.contains('calm'))goT(tg+1)},3400);
 dial.addEventListener('click',()=>goT(tg+1));
 
+/* LinkedIn projects: galleries + lightbox */
+(()=>{const P=[
+ {id:'ds',acc:'#1f5f8b',when:'Sep 2026 – present · Independent project',t:'Downstream: High-Hazard Dam Risk Platform',url:'downstream · dam risk explorer',
+  d:'A full-stack geospatial web app built on the U.S. Army Corps of Engineers National Inventory of Dams. Type a ZIP code or city and see which high-hazard dams stand above your community, what condition they are in, and who lives downstream.',
+  s:[['16,323','high-hazard dams mapped'],['2,633','rated poor or unsatisfactory'],['3,595','with no condition rating'],['2,464','without an emergency action plan'],['0–100','transparent screening score'],['64 yrs','median dam age']],
+  b:['ZIP and city search with radius filters, state dashboards and a profile page for every dam','A screening score built from condition, inspection recency, emergency plan, breach flood size and age, with every factor shown','Downstream river tracing on the USGS network, joined to 2020 Census residents','CSV export and a documented methodology, including the reporting lag in the inventory'],
+  k:['Python ETL','PostgreSQL + PostGIS','FastAPI','d3.js','Docker','GitHub Actions','pytest'],
+  img:[['ds-overview','Overview: national map and headline figures'],['ds-explorer','Map explorer: 25-mile radius around Midland, MI'],['ds-profile','Dam profile: Edenville Dam, screening score 79'],['ds-mobile','Responsive mobile layout']],
+  l:[['https://claude.ai/artifact/8U2CQCHc9m6f9KKKnV4srr','Open the live app ↗',1]],n:'A screening tool, not an engineering assessment.'},
+ {id:'sf',acc:'#c8322b',when:'Aug 2026 – present · Independent analysis · MTA open data',t:'Step-free Reachability Analysis: NYC Subway',url:'pateldixit28603.github.io/nyc-subway-step-free-reachability',
+  d:'The MTA measures accessibility one elevator at a time. A rider who needs step-free access takes a trip, not an elevator. This analysis checks every pair of step-free stations, transfer by transfer, on a route-layered graph of the subway.',
+  s:[['17,556','step-free journeys checked'],['133','accessible stations'],['5','chokepoint stations'],['128','can each go offline safely'],['1,750','trips severed by Euclid Av'],['15 min','elevator feed archive']],
+  b:['Route-layered network graph so every transfer must itself be step-free','Single-station outage test across all 133 stations; Euclid Av alone cuts off seven stations in southeast Queens','Random multi-outage sampling shows averages above 95% while the worst draws lose a quarter of journeys','Live MTA elevator and escalator feed archived every 15 minutes by a scheduled workflow'],
+  k:['Python','Graph analysis','GTFS + MTA open data','GitHub Actions','GitHub Pages'],
+  img:[['sf-matrix','Every journey between 133 stations; red rows are trips severed'],['sf-map','With Euclid Av offline, southeast Queens is cut off'],['sf-average','Average vs worst draw as outages stack up']],
+  l:[['https://pateldixit28603.github.io/nyc-subway-step-free-reachability/','Open the analysis ↗',1],['https://github.com/pateldixit28603/nyc-subway-step-free-reachability','Source on GitHub ↗']],n:'Independent analysis; not affiliated with the MTA.'}];
+ const all=[];
+ $('#lpw').innerHTML=P.map((p,i)=>`<article class="lpc glass${i%2?' rv':''}" style="--acc:${p.acc}" data-p="${i}">
+  <div class="lpv"><div class="lpf"><div class="bar"><i></i><i></i><i></i><span>${esc(p.url)}</span></div>
+   <div class="lpm">${p.img.map((m,j)=>`<img src="proj/${m[0]}.webp" alt="${esc(m[1])}" loading="lazy" decoding="async" class="${j?'':'on'}">`).join('')}<span class="cap">${esc(p.img[0][1])}</span></div></div>
+   <div class="lpt" role="group" aria-label="${esc(p.t)} images">${p.img.map((m,j)=>`<button aria-pressed="${!j}" aria-label="${esc(m[1])}"><img src="proj/${m[0]}.webp" alt="" loading="lazy"></button>`).join('')}</div></div>
+  <div class="lpd"><span class="when">${esc(p.when)}</span><h3>${esc(p.t)}</h3><p>${esc(p.d)}</p>
+   <div class="lps">${p.s.map(s=>`<div><strong>${s[0]}</strong><span>${esc(s[1])}</span></div>`).join('')}</div>
+   <ul>${p.b.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>
+   <div class="lpk">${p.k.map(x=>`<span>${esc(x)}</span>`).join('')}</div>
+   <div class="lpl">${p.l.map(x=>`<a href="${x[0]}" target="_blank" rel="noopener"${x[2]?' class="pri"':''}>${esc(x[1])}</a>`).join('')}</div>
+   <p class="lpn">${esc(p.n)}</p></div></article>`).join('');
+ P.forEach(p=>p.img.forEach(m=>all.push(m)));
+ $$('.lpc').forEach(c=>{const p=P[+c.dataset.p],ims=c.querySelectorAll('.lpm img'),bs=c.querySelectorAll('.lpt button'),cap=c.querySelector('.cap');let cur=0,auto=true;
+  const show=j=>{cur=j;ims.forEach((x,k)=>x.classList.toggle('on',k===j));bs.forEach((x,k)=>x.setAttribute('aria-pressed',k===j));cap.textContent=p.img[j][1]};
+  bs.forEach((b,j)=>b.onclick=()=>{auto=false;show(j)});
+  setInterval(()=>{if(auto&&!reduce&&!document.hidden)show((cur+1)%ims.length)},4200);
+  const f=c.querySelector('.lpf'),v=c.querySelector('.lpv');
+  v.addEventListener('pointermove',e=>{const r=v.getBoundingClientRect();f.style.setProperty('--ry',((e.clientX-r.left)/r.width-.5)*14+'deg');f.style.setProperty('--rx',-((e.clientY-r.top)/r.height-.5)*10+'deg')});
+  v.addEventListener('pointerleave',()=>{f.style.removeProperty('--ry');f.style.removeProperty('--rx')});
+  c.querySelector('.lpm').onclick=()=>openL(all.indexOf(p.img[cur]))});
+ const L=$('#lbx'),LI=L.querySelector('img'),LP=L.querySelector('p');let li=0;
+ const setL=i=>{li=(i+all.length)%all.length;LI.src='proj/'+all[li][0]+'.webp';LI.alt=all[li][1];LP.textContent=`${all[li][1]} · ${li+1} / ${all.length}`};
+ function openL(i){setL(i);L.classList.add('on')}
+ L.onclick=e=>{if(e.target===L||e.target===LI)L.classList.remove('on')};
+ L.querySelector('.lp1').onclick=e=>{e.stopPropagation();setL(li-1)};L.querySelector('.lp2').onclick=e=>{e.stopPropagation();setL(li+1)};
+ addEventListener('keydown',e=>{if(!L.classList.contains('on'))return;if(e.key==='Escape')L.classList.remove('on');if(e.key==='ArrowRight')setL(li+1);if(e.key==='ArrowLeft')setL(li-1)});
+})();
+
+
+/* skill matrix + AWS strip */
+(()=>{const SM=[['Analytics & SQL','#2445d6','Query tuning, partitioning and indexing; KPI design; cohort and funnel analysis.',['Python','Pandas','NumPy','SQL','Query tuning','Partitioning','Indexing','Window functions','ETL','Data validation','A/B analysis','Statistics']],
+ ['BI & storytelling','#0f7b6c','Dashboards leadership actually opens, and charts that carry one clear point.',['Power BI','DAX','Power Query','Looker Studio','Excel','Pivot models','d3.js','Chart.js','Matplotlib','KPI scorecards']],
+ ['Data engineering','#7c3aed','Pipelines from raw public data to clean, tested, scheduled outputs.',['PostgreSQL','PostGIS','MySQL','MongoDB','DynamoDB','Airtable','Hadoop','Hive','Scheduled jobs','Data modelling','ER design','CSV/JSON APIs']],
+ ['Machine learning & AI','#be185d','From regression baselines to retrieval-augmented LLM apps.',['scikit-learn','XGBoost','Regression','Classification','Feature engineering','LangChain','RAG','Vector search','OpenAI API','Prompt design','Evaluation']],
+ ['Cloud & DevOps','#c2410c','Certified on AWS; ships with containers and automated pipelines.',['AWS','Google Cloud','Docker','GitHub Actions','Jenkins','CI/CD','IAM','Git','Linux','GitHub Pages']],
+ ['Backend & web','#0369a1','APIs and front ends for data products people can use.',['FastAPI','REST APIs','JavaScript','three.js','HTML/CSS','pytest','OTP auth','Responsive UI']],
+ ['Geospatial & networks','#3f6212','Maps, river networks and transit graphs on open data.',['GeoJSON','Spatial joins','USGS hydrography','Census 2020','GTFS','Graph analysis','Network resilience','Leaflet']],
+ ['Ways of working','#b45309','How the work gets done with teams and stakeholders.',['Agile / Scrum','Jira','UML','Stakeholder interviews','Documentation','Video editing','Captions QA','Mentoring']]];
+ $('#skm').innerHTML=SM.map(g=>`<div style="--c:${g[1]};--w:${30+g[3].length*5}%"><h4>${esc(g[0])}<small>${g[3].length}</small></h4><p>${esc(g[2])}</p><div class="ch">${g[3].map(x=>`<span>${esc(x)}</span>`).join('')}</div></div>`).join('');
+ const AW=['EC2','S3','EBS','EFS','Lambda','CloudFront','API Gateway','KMS','RDS','DynamoDB','AWS CLI','CloudTrail','VPC design','ECS / EKS','Shield','WAF','Config','Elastic Beanstalk','Glacier','Route 53','ELB','IoT','Machine Learning','Analytics'];
+ $('#awr').innerHTML=[...AW,...AW].map(x=>`<span>${x}</span>`).join('');
+})();
 /* archive */
-const AR=[['Data','Step-Free Reachability','17,556 journeys, 133 stations, 5 chokepoints; outage archive every 15 min.'],['Data','Aspire High Data System','Airtable + Looker Studio + Power BI across seven program streams.'],['BI','Credit Card Dashboard','SQL to Power BI; 28.8% weekly revenue growth insight.'],['AI','QuickQuest','LangChain RAG over PDF knowledge bases with OpenAI and a vector DB.'],['AI','Prajna AI Search','Open-source AI answer engine with sources.','https://prajna-ai-search.onrender.com'],['Web','Downstream','High-hazard dams upstream of your home, from the National Inventory of Dams.','https://github.com/pateldixit28603/downstream'],['Web','Aspire High Website','Public site and staff portal on GitHub Pages.','https://pateldixit28603.github.io/aspire-high'],['Coursework','CampusKart','Full-stack marketplace; Jenkins CI/CD on AWS EC2.'],['ML','Stock Forecasting','50,000+ records; regression models at 70–75% accuracy.']];
+const AR=[['Data','Downstream: Dam Risk Platform','16,323 high-hazard dams; ZIP search, 0–100 screening score, downstream river tracing.','https://claude.ai/artifact/8U2CQCHc9m6f9KKKnV4srr'],['Data','Step-Free Reachability','17,556 journeys, 133 stations, 5 chokepoints; outage archive every 15 min.'],['Data','Aspire High Data System','Airtable + Looker Studio + Power BI across seven program streams.'],['BI','Credit Card Dashboard','SQL to Power BI; 28.8% weekly revenue growth insight.'],['AI','QuickQuest','LangChain RAG over PDF knowledge bases with OpenAI and a vector DB.'],['AI','Prajna AI Search','Open-source AI answer engine with sources.','https://prajna-ai-search.onrender.com'],['Web','Downstream','High-hazard dams upstream of your home, from the National Inventory of Dams.','https://github.com/pateldixit28603/downstream'],['Web','Aspire High Website','Public site and staff portal on GitHub Pages.','https://pateldixit28603.github.io/aspire-high'],['Coursework','CampusKart','Full-stack marketplace; Jenkins CI/CD on AWS EC2.'],['ML','Stock Forecasting','50,000+ records; regression models at 70–75% accuracy.']];
 const AC=['All','Data','BI','AI','Web','ML','Coursework'];let ac='All';
 $('#af').innerHTML=AC.map(c=>`<button data-c="${c}" aria-pressed="${c==='All'}">${c}</button>`).join('');
 const drawA=()=>{const L2=AR.filter(a=>ac==='All'||a[0]===ac);$('#aN').textContent=L2.length;$('#al').innerHTML=L2.map(a=>`<div class="arow"><span class="c mono">${a[0]}</span><strong>${a[1]}</strong><p>${a[2]}</p>${a[3]?`<a href="${a[3]}">Open ↗</a>`:'<span class="mono" style="color:var(--mute)">Case study</span>'}</div>`).join('')};
@@ -1350,23 +1476,42 @@ const fine=matchMedia('(hover:hover) and (pointer:fine)').matches;
  for(let n=0;n<110;n++){let x,y;do{x=rnd()*S;y=rnd()*S}while(Math.hypot(x-C,y-C)<300);const w=10+rnd()*26,h=6+rnd()*12,r=rnd()<.5;g.save();g.translate(x,y);if(r)g.rotate(Math.PI/2);g.fillStyle='rgba(0,0,150,1)';g.fillRect(-w/2,-h/2,w,h);g.fillStyle='rgba(120,0,255,1)';g.fillRect(-w/2-3,-h/2,4,h);g.fillRect(w/2-1,-h/2,4,h);g.restore()}
  g.strokeStyle='rgba(255,0,0,.8)';g.lineWidth=2;g.strokeRect(C-128,C-128,256,256);g.strokeStyle='rgba(0,255,0,.25)';g.lineWidth=10;g.strokeRect(C-128,C-128,256,256);
  const bt=new THREE.CanvasTexture(bc);bt.anisotropy=R.capabilities.getMaxAnisotropy();
+ const PX=S/40,capPos=[];for(let i=0;i<70;i++){let x2,z2;do{x2=(rnd()-.5)*22;z2=(rnd()-.5)*22}while(Math.hypot(x2,z2)<3.6);capPos.push([x2,z2,rnd()<.5?0:Math.PI/2])}
+ const icPos=[];for(let i=0;i<10;i++){let x2,z2;do{x2=(rnd()-.5)*20;z2=(rnd()-.5)*20}while(Math.hypot(x2,z2)<4.4||capPos.some(c=>Math.hypot(c[0]-x2,c[1]-z2)<1));icPos.push([x2,z2,rnd()<.5?0:Math.PI/2])}
+ const sk=document.createElement('canvas');sk.width=sk.height=S;const q2=sk.getContext('2d');q2.fillStyle='#000';q2.fillRect(0,0,S,S);q2.lineCap='round';q2.lineJoin='round';
+ paths.forEach(P=>{const v=rnd();q2.strokeStyle=`rgb(0,${v*255|0},0)`;q2.lineWidth=14*P.w/2.4;q2.beginPath();P.pt.forEach(([x,y],i)=>i?q2.lineTo(x,y):q2.moveTo(x,y));q2.stroke()});
+ q2.globalCompositeOperation='lighter';
+ for(let n=0;n<520;n++){let x,y;do{x=rnd()*S;y=rnd()*S}while(Math.hypot(x-C,y-C)<300);q2.fillStyle='rgb(0,0,200)';q2.beginPath();q2.arc(x,y,4.2,0,7);q2.fill();q2.fillStyle='#000';q2.globalCompositeOperation='source-over';q2.beginPath();q2.arc(x,y,1.8,0,7);q2.fill();q2.globalCompositeOperation='lighter'}
+ q2.font='600 15px "Geist Mono",monospace';q2.textAlign='center';q2.textBaseline='middle';
+ capPos.forEach(([x2,z2,r],i)=>{const cx=C+x2*PX,cy=C+z2*PX;q2.save();q2.translate(cx,cy);q2.rotate(-r);q2.fillStyle='rgb(0,0,255)';q2.fillRect(-7.5,-4,4.5,8);q2.fillRect(3,-4,4.5,8);
+  q2.strokeStyle='rgba(255,0,0,.9)';q2.lineWidth=1.6;q2.strokeRect(-11,-6.5,22,13);q2.restore();q2.fillStyle='rgba(255,0,0,.85)';q2.fillText((i%3?'C':'R')+(i+1),cx+(r?18:0),cy+(r?0:-16))});
+ icPos.forEach(([x2,z2,r],i)=>{const cx=C+x2*PX,cy=C+z2*PX;q2.save();q2.translate(cx,cy);q2.rotate(-r);q2.strokeStyle='rgba(255,0,0,.9)';q2.lineWidth=1.8;q2.strokeRect(-27,-20,54,40);q2.beginPath();q2.arc(-21,-14,2.4,0,7);q2.fillStyle='rgba(255,0,0,.9)';q2.fill();
+  q2.fillStyle='rgb(0,0,255)';for(let k=0;k<6;k++){q2.fillRect(-19+k*7.4,-26,3.6,8);q2.fillRect(-19+k*7.4,18,3.6,8)}q2.restore();q2.fillStyle='rgba(255,0,0,.85)';q2.fillText('U'+(i+2),cx,cy+(r?36:34))});
+ q2.strokeStyle='rgba(255,0,0,.75)';q2.lineWidth=2;q2.setLineDash([10,7]);q2.strokeRect(C-150,C-150,300,300);q2.setLineDash([]);q2.fillStyle='rgba(255,0,0,.8)';q2.font='600 18px "Geist Mono",monospace';q2.textAlign='left';q2.fillText('U1  DP-26',C-150,C-166);
+ q2.font='600 22px "Geist Mono",monospace';q2.fillText('DIXIT PATEL · MAINBOARD REV 26',C-560,C+700);
+ const st2=new THREE.CanvasTexture(sk);st2.anisotropy=bt.anisotropy;
  const BW=40;
- const boardM=new THREE.ShaderMaterial({uniforms:{map:{value:bt},uT:{value:0},uRev:{value:0},uLin:{value:0}},
+ const boardM=new THREE.ShaderMaterial({uniforms:{map:{value:bt},map2:{value:st2},uT:{value:0},uRev:{value:0},uLin:{value:0}},
   vertexShader:'varying vec2 vUv;void main(){vUv=uv;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}',
-  fragmentShader:`uniform sampler2D map;uniform float uT,uRev,uLin;varying vec2 vUv;
+  fragmentShader:`uniform sampler2D map,map2;uniform float uT,uRev,uLin;varying vec2 vUv;
   float h(vec2 p){return fract(sin(dot(p,vec2(127.1,311.7)))*43758.5453);}
-  void main(){vec4 m=texture2D(map,vUv);vec2 p=vUv-.5;float d=length(p)*2.;
-   float lit=smoothstep(uRev,uRev-.12,d);
-   float front=exp(-pow((d-uRev)*16.,2.))*step(.02,uRev);
+  float n2(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(h(i),h(i+vec2(1,0)),f.x),mix(h(i+vec2(0,1)),h(i+1.),f.x),f.y);}
+  void main(){vec4 m=texture2D(map,vUv);vec4 s=texture2D(map2,vUv);vec2 p=vUv-.5;float d=length(p)*2.;
+   float ph=s.g;float jd=d+(ph-.5)*.42+(n2(vUv*9.)-.5)*.12;
+   float lit=smoothstep(uRev,uRev-.32,jd);
+   float front=exp(-pow((jd-uRev)*11.,2.))*step(.02,uRev)*(1.-smoothstep(1.4,1.9,uRev));
    vec3 blue=vec3(.22,.5,1.),vio=vec3(.62,.38,1.),pink=vec3(1.,.42,.85);
-   float an=atan(p.y,p.x);vec3 tint=mix(blue,vio,.5+.5*sin(an*2.+uT*.25));tint=mix(tint,pink,.18*(.5+.5*sin(an*3.-1.)));
-   float pulse=pow(fract(d*2.6-uT*.55),10.)+.6*pow(fract(d*4.1-uT*.8+.37),14.);
-   vec3 base=vec3(.012,.018,.04)+vec3(.006,.01,.02)*h(floor(vUv*900.));
-   base+=vec3(.03,.035,.05)*m.b;            // parts
-   vec3 cu=vec3(.05,.07,.12)*m.r;            // unlit copper
-   vec3 glow=tint*(m.g*.9+m.r*1.6)*(.18+pulse*2.2)*lit;
-   glow+=vec3(.75,.85,1.)*(m.r*2.5+m.g)*front*1.4;
-   float vig=smoothstep(1.25,.25,d);
+   float an=atan(p.y,p.x);vec3 tint=mix(blue,vio,.5+.5*sin(an*2.+uT*.25));tint=mix(tint,pink,.16*(.5+.5*sin(an*3.-1.)));
+   float pulse=pow(fract(d*1.7-uT*.42+ph*9.),14.)+.55*pow(fract(d*2.9-uT*.7+ph*5.3),18.);
+   float mask=n2(vUv*340.)*.5+n2(vUv*45.)*.5;
+   vec3 base=vec3(.008,.017,.02)+vec3(.006,.012,.013)*mask;
+   base+=vec3(.026,.03,.042)*m.b;
+   base+=vec3(.11,.12,.14)*s.r*(.3+.7*lit);
+   base+=vec3(.26,.2,.11)*s.b*(.35+.65*lit);
+   vec3 cu=vec3(.045,.06,.09)*m.r*(1.+.4*mask);
+   vec3 glow=tint*(m.g*.7+m.r*1.45)*(.15+pulse*2.4)*lit;
+   glow+=vec3(.7,.82,1.)*m.r*front*1.05;
+   float vig=smoothstep(1.3,.2,d);
    vec3 oc=(base+cu+glow)*vig;gl_FragColor=vec4(uLin>.5?pow(oc,vec3(2.2)):oc,1.);}`});
  const board=new THREE.Mesh(new THREE.PlaneGeometry(BW,BW).rotateX(-Math.PI/2),boardM);sc.add(board);
 
@@ -1374,11 +1519,14 @@ const fine=matchMedia('(hover:hover) and (pointer:fine)').matches;
  const rr=(w,h,r)=>{const s2=new THREE.Shape(),x=-w/2,y=-h/2;s2.moveTo(x+r,y);s2.lineTo(x+w-r,y);s2.quadraticCurveTo(x+w,y,x+w,y+r);s2.lineTo(x+w,y+h-r);s2.quadraticCurveTo(x+w,y+h,x+w-r,y+h);s2.lineTo(x+r,y+h);s2.quadraticCurveTo(x,y+h,x,y+h-r);s2.lineTo(x,y+r);s2.quadraticCurveTo(x,y,x+r,y);return s2};
  const slab=(w,r,dp,bv)=>{const ge=new THREE.ExtrudeGeometry(rr(w-bv*2,w-bv*2,r),{depth:dp,bevelEnabled:true,bevelThickness:bv,bevelSize:bv,bevelSegments:5,curveSegments:10});ge.rotateX(-Math.PI/2);return ge};
  const chip=new THREE.Group();sc.add(chip);
- {const capG=new THREE.BoxGeometry(.22,.09,.11),icG=new THREE.BoxGeometry(.9,.14,.65),capM2=new THREE.MeshStandardMaterial({color:0x4a3720,roughness:.5,metalness:.15}),icM=new THREE.MeshStandardMaterial({color:0x08090b,roughness:.55,metalness:.3}),endM=new THREE.MeshStandardMaterial({color:0x8a8f99,metalness:1,roughness:.3});
-  const NC=90,caps=new THREE.InstancedMesh(capG,capM2,NC),ends=new THREE.InstancedMesh(new THREE.BoxGeometry(.045,.1,.12),endM,NC*2),o=new THREE.Object3D();let ei=0;
-  for(let i=0;i<NC;i++){let x2,z2;do{x2=(rnd()-.5)*22;z2=(rnd()-.5)*22}while(Math.hypot(x2,z2)<3.4);const ry=rnd()<.5?0:Math.PI/2;o.position.set(x2,.045,z2);o.rotation.set(0,ry,0);o.updateMatrix();caps.setMatrixAt(i,o.matrix);
-   [-1,1].forEach(sg=>{o.position.set(x2+Math.cos(ry)*.11*sg,.05,z2-Math.sin(ry)*.11*sg);o.updateMatrix();ends.setMatrixAt(ei++,o.matrix)})}
-  sc.add(caps,ends);const NI=12,ics=new THREE.InstancedMesh(icG,icM,NI);for(let i=0;i<NI;i++){let x2,z2;do{x2=(rnd()-.5)*20;z2=(rnd()-.5)*20}while(Math.hypot(x2,z2)<4.2);o.position.set(x2,.07,z2);o.rotation.set(0,rnd()<.5?0:Math.PI/2,0);o.updateMatrix();ics.setMatrixAt(i,o.matrix)}sc.add(ics)}
+ {const capG=new THREE.BoxGeometry(.17,.075,.1),icG=new THREE.BoxGeometry(.9,.13,.66),capM2=new THREE.MeshStandardMaterial({color:0x3b2e1f,roughness:.62,metalness:.05,envMapIntensity:.35}),icM=new THREE.MeshPhysicalMaterial({color:0x07080a,roughness:.62,metalness:.1,clearcoat:.2,envMapIntensity:.4}),endM=new THREE.MeshStandardMaterial({color:0x8c9098,metalness:1,roughness:.38,envMapIntensity:.45});
+  const NC=capPos.length,caps=new THREE.InstancedMesh(capG,capM2,NC),ends=new THREE.InstancedMesh(new THREE.BoxGeometry(.04,.085,.105),endM,NC*2),o=new THREE.Object3D();let ei=0;
+  capPos.forEach(([x2,z2,ry],i)=>{o.position.set(x2,.0375,z2);o.rotation.set(0,ry,0);o.updateMatrix();caps.setMatrixAt(i,o.matrix);
+   [-1,1].forEach(sg=>{o.position.set(x2+Math.cos(ry)*.095*sg,.043,z2-Math.sin(ry)*.095*sg);o.updateMatrix();ends.setMatrixAt(ei++,o.matrix)})});
+  const NI=icPos.length,ics=new THREE.InstancedMesh(icG,icM,NI),ilg=new THREE.InstancedMesh(new THREE.BoxGeometry(.07,.05,.16),endM,NI*12);let li2=0;
+  icPos.forEach(([x2,z2,ry],i)=>{o.position.set(x2,.075,z2);o.rotation.set(0,ry,0);o.updateMatrix();ics.setMatrixAt(i,o.matrix);
+   for(let k=0;k<6;k++)[-1,1].forEach(sg=>{const lx=-.37+k*.145,lz=sg*.4;o.position.set(x2+Math.cos(ry)*lx+Math.sin(ry)*lz,.03,z2-Math.sin(ry)*lx+Math.cos(ry)*lz);o.updateMatrix();ilg.setMatrixAt(li2++,o.matrix)})});
+  sc.add(caps,ends,ics,ilg)}
  const mkC=(w,h,f)=>{const c=document.createElement('canvas');c.width=w;c.height=h;f(c.getContext('2d'),w,h);const t=new THREE.CanvasTexture(c);t.anisotropy=8;return t};
  const subT=mkC(1024,1024,(x,W,H)=>{x.fillStyle='#0c1712';x.fillRect(0,0,W,H);for(let i=0;i<9000;i++){x.fillStyle=`rgba(${20+rnd()*30|0},${40+rnd()*40|0},${30+rnd()*30|0},.25)`;x.fillRect(rnd()*W,rnd()*H,2,2)}
   x.fillStyle='#c9a24a';const pad=(px,py,w,h)=>x.fillRect(px,py,w,h);for(let k=0;k<44;k++){const o=60+k*20.5;pad(o,18,9,26);pad(o,H-44,9,26);pad(18,o,26,9);pad(W-44,o,26,9)}
@@ -1390,11 +1538,11 @@ const fine=matchMedia('(hover:hover) and (pointer:fine)').matches;
  const hsM=new THREE.MeshPhysicalMaterial({color:0x1c1e24,roughness:.4,roughnessMap:brT,metalness:1,bumpMap:brT,bumpScale:.0025,clearcoat:.3,clearcoatRoughness:.3,envMapIntensity:.42});
  const hs=new THREE.Mesh(slab(3.5,.22,.2,.06),hsM);hs.position.y=.2;chip.add(hs);
  // pins
- const pinM=new THREE.MeshStandardMaterial({color:0xd8b065,metalness:1,roughness:.22,emissive:0x5a7dff,emissiveIntensity:0});
+ const pinM=new THREE.MeshStandardMaterial({color:0xa9823a,metalness:1,roughness:.34,emissive:0x5a7dff,emissiveIntensity:0,envMapIntensity:.32});
  const NP=24,pins=new THREE.InstancedMesh(new THREE.BoxGeometry(.075,.045,.42),pinM,NP*4),mt=new THREE.Object3D();let pi=0;
  D.forEach(([dx,dy])=>{for(let i=0;i<NP;i++){const o=(i-(NP-1)/2)*(4.1/NP);mt.position.set(dx*2.38+(-dy)*o,.04,dy*2.38+dx*o);mt.rotation.set(0,dx?Math.PI/2:0,0);mt.updateMatrix();pins.setMatrixAt(pi++,mt.matrix)}});chip.add(pins);
  // tiny capacitors on the substrate
- const capG=new THREE.BoxGeometry(.16,.07,.08),capM=new THREE.MeshStandardMaterial({color:0x6b5a3a,metalness:.6,roughness:.4});
+ const capG=new THREE.BoxGeometry(.16,.07,.08),capM=new THREE.MeshStandardMaterial({color:0x3a2d1c,metalness:.15,roughness:.6,envMapIntensity:.35});
  for(let i=0;i<14;i++){const c2=new THREE.Mesh(capG,capM),sd=i%4,o=((i>>2)-1.5)*.55;const e=2.0;c2.position.set(sd<2?(sd?-e:e):o,.24,sd<2?o:(sd==2?-e:e));if(sd<2)c2.rotation.y=Math.PI/2;chip.add(c2)}
  // laser-etched top (original DP monogram, not a brand logo)
  const lc=document.createElement('canvas');lc.width=lc.height=1024;const lt=new THREE.CanvasTexture(lc);lt.encoding=THREE.sRGBEncoding;lt.anisotropy=8;
@@ -1411,7 +1559,7 @@ const fine=matchMedia('(hover:hover) and (pointer:fine)').matches;
   x.fillStyle='#eef2ff';x.font='700 78px Geist, system-ui, sans-serif';x.textAlign='center';x.textBaseline='alphabetic';
   if(x.letterSpacing!==undefined)x.letterSpacing='14px';x.fillText('DIXIT PATEL',512,722);
   x.fillStyle='#a9b6e8';x.font='500 30px "Geist Mono", monospace';if(x.letterSpacing!==undefined)x.letterSpacing='6px';x.fillText('DATA · CLOUD · AI',512,782);
-  x.fillStyle='#7f8bb8';x.font='500 24px "Geist Mono", monospace';x.textAlign='left';x.fillText('DP-26  REV A1',72,952);x.textAlign='right';x.fillText('NYC · AMD  2026',952,952);
+  x.fillStyle='#7f8bb8';x.font='500 24px "Geist Mono", monospace';x.textAlign='left';x.fillText('DP-26  REV A1',72,952);x.textAlign='right';x.fillText('NEW YORK · 2026',952,952);
   x.beginPath();x.moveTo(60,60);x.lineTo(110,60);x.lineTo(60,110);x.closePath();x.fillStyle='#c9d2f5';x.fill();
   lt.needsUpdate=true};
  drawLogo();(document.fonts?Promise.race([Promise.all([document.fonts.load('800 100px Geist'),document.fonts.load('500 30px "Geist Mono"')]),new Promise(r=>setTimeout(r,900))]):Promise.resolve()).then(drawLogo);
@@ -1425,7 +1573,10 @@ const fine=matchMedia('(hover:hover) and (pointer:fine)').matches;
  // soft glows
  const rad=(c0,c1)=>{const c=document.createElement('canvas');c.width=c.height=256;const x=c.getContext('2d'),gg=x.createRadialGradient(128,128,0,128,128,128);gg.addColorStop(0,c0);gg.addColorStop(.35,c1);gg.addColorStop(1,'rgba(0,0,0,0)');x.fillStyle=gg;x.fillRect(0,0,256,256);return new THREE.CanvasTexture(c)};
  const haloM=new THREE.MeshBasicMaterial({map:rad('rgba(120,150,255,.9)','rgba(90,80,255,.28)'),transparent:true,blending:THREE.AdditiveBlending,depthWrite:false,opacity:0});
- const halo=new THREE.Mesh(new THREE.PlaneGeometry(13,13).rotateX(-Math.PI/2),haloM);halo.position.y=.015;sc.add(halo);
+ const halo=new THREE.Mesh(new THREE.PlaneGeometry(9,9).rotateX(-Math.PI/2),haloM);halo.position.y=.015;sc.add(halo);
+ // contact shadow so the package sits on the board
+ const shT=(()=>{const c=document.createElement('canvas');c.width=c.height=256;const x=c.getContext('2d');x.filter='blur(16px)';x.fillStyle='#000';x.fillRect(52,52,152,152);return new THREE.CanvasTexture(c)})();
+ const shd=new THREE.Mesh(new THREE.PlaneGeometry(6.4,6.4).rotateX(-Math.PI/2),new THREE.MeshBasicMaterial({map:shT,transparent:true,opacity:0,depthWrite:false,color:0x000000}));shd.position.y=.006;sc.add(shd);
  // bokeh dust above the board
  const NB=160,bp=new Float32Array(NB*3),bcol=new Float32Array(NB*3),pal=[[.35,.55,1],[.6,.4,1],[1,.45,.85],[.8,.9,1]];
  for(let i=0;i<NB;i++){bp[i*3]=(rnd()-.5)*26;bp[i*3+1]=.8+rnd()*7;bp[i*3+2]=(rnd()-.5)*26;const c=pal[i%4];bcol.set(c,i*3)}
@@ -1458,11 +1609,11 @@ const fine=matchMedia('(hover:hover) and (pointer:fine)').matches;
  const far=()=>cam.aspect<1?1.45:1;
  function frame(now){const t=(now-t0)/1000+skip;
   // chip lands
-  const land=ob((t-.25)/1.15);chip.position.y=lerp(3.2,0,land);chip.rotation.y=lerp(-.7,0,eo((t-.25)/1.3));chip.visible=t>.2;
+  const land=ob((t-.25)/1.15);chip.position.y=lerp(3.2,0,land);shd.material.opacity=.9*cl(1-chip.position.y/2.2);shd.scale.setScalar(1+chip.position.y*.25);chip.rotation.y=lerp(-.7,0,eo((t-.25)/1.3));chip.visible=t>.2;
   // power-on
-  boardM.uniforms.uT.value=t;boardM.uniforms.uRev.value=lerp(0,1.55,eo((t-1.05)/1.9));
-  pinM.emissiveIntensity=eo((t-1.0)/.5)*.55*(1+.15*Math.sin(t*6));
-  haloM.opacity=eo((t-1.0)/1.0)*.28;bokM.opacity=eo((t-.6)/1.6)*.55;
+  boardM.uniforms.uT.value=t;boardM.uniforms.uRev.value=lerp(0,2.4,eo((t-1.0)/2.3));
+  pinM.emissiveIntensity=eo((t-1.0)/.5)*.28*(1+.15*Math.sin(t*6));
+  haloM.opacity=eo((t-1.2)/1.4)*.12;bokM.opacity=eo((t-.6)/1.6)*.55;
   l1.intensity=l2.intensity=eo((t-1.1)/.8)*2.2;
   logoM.emissiveIntensity=eo((t-1.75)/.8)*.75;swM.uniforms.uS.value=lerp(-.6,2.4,cl((t-2.05)/.9));
   bp.forEach((v,i)=>{if(i%3===1)bp[i]=v+Math.sin(t*.5+i)*.0015});bg.attributes.position.needsUpdate=true;bok.rotation.y=t*.02;
