@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://pateldixit28603.github.io/sitemap.xml

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Page not found · Dixit Patel</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="/photo.jpg">
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@200;600;800&family=Geist+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#eeebe5;--ink:#1b1c20;--mute:#62646c;--blue:#2445d6}
+@media(prefers-color-scheme:dark){:root{--bg:#000;--ink:#f6efff;--mute:#b9b6c9;--blue:#c9d2ff}}
+*{box-sizing:border-box}
+html,body{height:100%;margin:0}
+body{background:var(--bg);color:var(--ink);font:17px/1.6 Geist,system-ui,sans-serif;display:grid;place-items:center;overflow:hidden;-webkit-font-smoothing:antialiased}
+canvas{position:fixed;inset:0;width:100%;height:100%}
+main{position:relative;text-align:center;padding:24px;max-width:640px}
+.eye{font:500 13px "Geist Mono",ui-monospace,monospace;letter-spacing:.08em;text-transform:uppercase;color:var(--blue)}
+h1{font-size:clamp(90px,22vw,220px);line-height:.9;margin:14px 0;font-weight:800;letter-spacing:-.06em}
+h1 span{display:inline-block;transition:transform .2s}
+p{color:var(--mute);margin:0 0 28px}
+a{display:inline-flex;align-items:center;gap:8px;padding:13px 22px;border-radius:99px;background:var(--ink);color:var(--bg);text-decoration:none;font-weight:600}
+a:focus-visible{outline:2.5px solid var(--blue);outline-offset:3px}
+</style>
+</head>
+<body>
+<canvas id="c" aria-hidden="true"></canvas>
+<main>
+  <div class="eye">Error 404 · off the map</div>
+  <h1 id="h" aria-label="404"><span>4</span><span>0</span><span>4</span></h1>
+  <p>This page is not in the dataset. Every query has an answer somewhere, but not here.</p>
+  <a href="/">Back to the portfolio →</a>
+</main>
+<script>
+const c=document.getElementById('c'),x=c.getContext('2d'),R=matchMedia('(prefers-reduced-motion: reduce)').matches;let W,H,mx=-999,my=-999;
+const fit=()=>{W=c.width=innerWidth*devicePixelRatio;H=c.height=innerHeight*devicePixelRatio};fit();addEventListener('resize',fit);
+addEventListener('pointermove',e=>{mx=e.clientX*devicePixelRatio;my=e.clientY*devicePixelRatio;
+ document.querySelectorAll('#h span').forEach(s=>{const r=s.getBoundingClientRect(),dx=r.left+r.width/2-e.clientX,dy=r.top+r.height/2-e.clientY,d=Math.hypot(dx,dy),f=Math.max(0,1-d/260);s.style.transform=`translate(${dx/d*f*30||0}px,${dy/d*f*30||0}px) rotate(${dx/d*f*12||0}deg)`})});
+const col=getComputedStyle(document.documentElement).getPropertyValue('--blue');
+(function d(t){x.clearRect(0,0,W,H);const g=28*devicePixelRatio;
+ for(let i=g/2;i<W;i+=g)for(let j=g/2;j<H;j+=g){const dd=Math.hypot(i-mx,j-my),k=Math.max(0,1-dd/(220*devicePixelRatio)),w=R?0:Math.sin(i*.004+j*.003+t/900)*.5+.5;
+  x.globalAlpha=.12+k*.6;x.fillStyle=col;x.beginPath();x.arc(i,j,(1.1+w*.8+k*3)*devicePixelRatio,0,7);x.fill()}
+ requestAnimationFrame(d)})(0);
+</script>
+</body>
+</html>
