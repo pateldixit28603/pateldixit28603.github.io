@@ -175,7 +175,7 @@ html{scroll-padding-top:90px;scroll-behavior:smooth}
 @media(max-width:520px){.pnav .sec{display:none}.pnav .nm{margin-right:auto}}
 </style>
 <header class="pnav glass"><a class="av" href="#top" aria-label="Back to top"><img src="photo.jpg" alt=""></a><span class="nm">Dixit Patel</span><span class="sec mono" id="sec">Intro</span><button class="kb mono" id="kOpen" aria-label="Open command menu">⌘K</button><button class="mb" id="mOpen" aria-label="Open menu" aria-expanded="false">☰</button></header>
-<nav class="menu glass" id="menu" aria-label="Sections"><a href="#work">Work <span class="mono">01</span></a><a href="#projects">Projects <span class="mono">01b</span></a><a href="#flagship">Flagship <span class="mono">02</span></a><a href="#devices">Showcase <span class="mono">03</span></a><a href="#lab">What-if lab <span class="mono">04</span></a><a href="#path">Path <span class="mono">05</span></a><a href="#skills">Tools <span class="mono">06</span></a><a href="#archive">Archive <span class="mono">07</span></a><a href="#contact">Contact <span class="mono">08</span></a></nav>
+<nav class="menu glass" id="menu" aria-label="Sections"><a href="#now">Now <span class="mono">00</span></a><a href="#work">Work <span class="mono">01</span></a><a href="#projects">Projects <span class="mono">01b</span></a><a href="#flagship">Flagship <span class="mono">02</span></a><a href="#devices">Showcase <span class="mono">03</span></a><a href="#lab">What-if lab <span class="mono">04</span></a><a href="#path">Path <span class="mono">05</span></a><a href="#skills">Tools <span class="mono">06</span></a><a href="#archive">Archive <span class="mono">07</span></a><a href="#contact">Contact <span class="mono">08</span></a></nav>
 
 <main>
 <style>
@@ -346,6 +346,32 @@ html{scroll-padding-top:90px;scroll-behavior:smooth}
 <section class="band" id="proof" data-s="Proof" style="padding-top:20px"><div class="wrap">
   <div class="pg" id="pg"></div>
 </div><div class="mq" aria-hidden="true"><div id="mq"></div></div></section>
+<style>
+.now{padding-block:clamp(110px,16vh,180px)}
+.nowg{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.85fr);gap:60px;align-items:center}
+.scrub{font:300 clamp(30px,3.6vw,52px)/1.14 Geist,system-ui,sans-serif;letter-spacing:-.035em;margin:18px 0 30px;color:var(--ink)}
+.scrub .sw{opacity:.13;transition:opacity .35s ease}.scrub .sw.on{opacity:1}
+.scrub b{font-weight:600}
+.nowp{color:var(--mute);font-size:17px;line-height:1.6;max-width:60ch;margin:0 0 24px}
+.nowl{display:flex;gap:22px;flex-wrap:wrap}.nowl a{color:var(--ink);text-decoration:none;font-weight:500;padding-bottom:4px;background:linear-gradient(currentColor,currentColor) 0 100%/100% 1.5px no-repeat;transition:background-size .3s}.nowl a:hover{background-size:0 1.5px;background-position:100% 100%}
+.fan{position:relative;height:440px;perspective:1600px}
+.fan .fc{position:absolute;left:50%;top:50%;width:min(420px,88%);aspect-ratio:16/10;margin:0;border-radius:18px;overflow:hidden;background:#fff;box-shadow:0 30px 60px -24px #10103a66,0 0 0 1px #00000010;transform:translate(-50%,-50%) translate(calc(var(--i)*8px),calc(var(--i)*-8px)) rotate(calc(var(--i)*-2.2deg));transition:transform .7s cubic-bezier(.2,.75,.2,1),box-shadow .4s;cursor:pointer;z-index:calc(10 - var(--i))}
+.fan .fc img{width:100%;height:100%;object-fit:cover;object-position:top;display:block}
+.fan .fc figcaption{position:absolute;left:12px;bottom:12px;background:#ffffffe8;color:#1b1c20;font:500 12.5px "Geist Mono",ui-monospace,monospace;padding:6px 10px;border-radius:8px;box-shadow:0 4px 14px #0002}
+.fan:hover .fc{transform:translate(-50%,-50%) translate(calc((var(--i) - 2)*58px),calc(var(--i)*-14px)) rotate(calc((var(--i) - 2)*7deg))}
+.fan .fc:hover{box-shadow:0 40px 80px -24px #10103a88}
+.fanh .fh2{display:none}@media(hover:none){.fanh .fh1{display:none}.fanh .fh2{display:inline}}
+.fanh{text-align:center;font:500 12px "Geist Mono",ui-monospace,monospace;letter-spacing:.08em;color:var(--mute);text-transform:uppercase;margin-top:8px}
+@media(max-width:960px){.nowg{grid-template-columns:1fr}.fan{height:340px}}
+</style>
+<section class="band now" id="now" data-s="Now"><div class="wrap nowg">
+  <div><span class="eye mono">Now</span>
+  <p class="scrub" id="scrub">I turn messy data into systems people use every day. Right now that is the participant data system at <b>Aspire High Youth Development</b> in New York, with <b>Downstream</b> and <b>Prajna</b> built on the side.</p>
+  <p class="nowp">Before Aspire High: backend features for a student app at Brainy Beam in Ahmedabad and stock forecasting at STYPIX. M.S. in Computer Science (Data Science) from Pace University, two AWS certifications, and volunteer editing for Google Developer Groups NYC.</p>
+  <div class="nowl"><a href="https://www.linkedin.com/in/dixitjayeshpatel/" target="_blank" rel="noopener">LinkedIn</a><a href="https://github.com/pateldixit28603" target="_blank" rel="noopener">GitHub</a><a href="#projects">Projects</a><a href="#contact">Contact</a></div></div>
+  <div><div class="fan" id="fan"></div><p class="fanh"><span class="fh1">Hover to fan · click a card to bring it forward</span><span class="fh2">Tap a card to bring it forward</span></p></div>
+</div></section>
+
 
 <style>
 .wh{text-align:center}
@@ -441,7 +467,16 @@ html{scroll-padding-top:90px;scroll-behavior:smooth}
 @media(max-width:960px){.fh{grid-template-columns:1fr}.fs{grid-template-columns:repeat(2,minmax(0,1fr))}.ft{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:520px){.ft{grid-template-columns:1fr}}
 </style>
-<section class="band" id="flagship" data-s="Flagship"><div class="wrap">
+<style>
+#flagship.xp{position:relative;--ink:#ffffff;--mute:#b9c1e0;--glass:#ffffff0d;--gb:#ffffff24;--card:#ffffff17;--blue:#a9b8ff;--blue2:#ffffff17;--line:#ffffff22;color:var(--ink);padding-block:clamp(120px,16vh,190px);margin-block:40px}
+.xpbg{position:absolute;inset:0;z-index:0;background:radial-gradient(90% 70% at 72% 0%,#2a3a8c 0%,#121a4a 45%,#070a1c 100%);clip-path:inset(calc(var(--k,1)*8%) calc(var(--k,1)*12%) round calc(var(--k,1)*40px + 6px));box-shadow:0 60px 120px -40px #0b1030aa;will-change:clip-path}
+.xpbg::after{content:"";position:absolute;inset:0;background:radial-gradient(40% 30% at 20% 90%,#7c3aed33,transparent),radial-gradient(30% 25% at 85% 70%,#1d4ed833,transparent)}
+#flagship.xp>.wrap{position:relative;z-index:1;opacity:var(--o,1);transform:translateY(calc((1 - var(--o,1))*40px))}
+#flagship.xp h2 b,#flagship.xp h2 b .w>i{background:linear-gradient(100deg,#c9d4ff,#f0c6ff);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
+#flagship.xp .glass{background:#ffffff0c;border-color:#ffffff1f;backdrop-filter:blur(10px)}
+.big .bw{background:linear-gradient(90deg,var(--ink) 0 calc(var(--f,0)*100%),transparent calc(var(--f,0)*100% + .5%));-webkit-background-clip:text;background-clip:text}
+</style>
+<section class="band xp" id="flagship" data-s="Flagship"><div class="xpbg" aria-hidden="true"></div><div class="wrap">
   <div class="fh"><div><span class="eye mono">Flagship · Aspire High Youth Development</span><h2>Seven programs. <b>One source of truth.</b></h2></div>
   <p class="lede" style="margin:0">I designed the participant data system for a youth development nonprofit. Front-line staff enter data once in Airtable; Looker Studio and Power BI turn it into the reports leadership and funders need, with access set by role and no more spreadsheets rebuilt by hand.</p></div>
   <div class="fs">
@@ -679,7 +714,7 @@ html{scroll-padding-top:90px;scroll-behavior:smooth}
 </div></section>
 <style>
 .how{overflow:hidden}
-.big{font:300 clamp(80px,14vw,200px)/1 Geist;letter-spacing:-.06em;color:transparent;-webkit-text-stroke:1.2px color-mix(in srgb,var(--ink) 40%,transparent);white-space:nowrap;display:flex;gap:.3em;width:max-content;animation:mq 50s linear infinite}
+.big{font:300 clamp(80px,14vw,200px)/1 Geist;letter-spacing:-.06em;color:transparent;-webkit-text-stroke:1.2px color-mix(in srgb,var(--ink) 40%,transparent);white-space:nowrap;display:flex;gap:.3em;width:max-content;will-change:transform;padding-left:6vw}
 .hw{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:50px;margin-top:40px}
 .qt{margin:30px 0 0;padding-left:18px;border-left:2px solid var(--blue);color:var(--mute);font-size:17px;max-width:46ch}
 .sl{display:grid;gap:26px}
@@ -689,7 +724,7 @@ html{scroll-padding-top:90px;scroll-behavior:smooth}
 .sl .mono{color:var(--blue);padding-top:6px}
 @media(max-width:860px){.hw{grid-template-columns:1fr}}
 </style>
-<section class="band how" id="how" data-s="How I work"><div class="big" aria-hidden="true"><span>Listen → Map → Ship → Measure →</span><span>Listen → Map → Ship → Measure →</span></div>
+<section class="band how" id="how" data-s="How I work"><div class="big" id="bigw" aria-hidden="true"></div>
 <div class="wrap hw">
   <div><h2>How I work</h2><p class="qt">“A dashboard nobody opens is just an expensive spreadsheet. I start with the people who enter the data and the people who read the report.”</p></div>
   <div class="sl" id="sl">
@@ -1008,7 +1043,7 @@ $('#cP').onclick=()=>stepC(-1);$('#cN').onclick=()=>stepC(1);
 /* 3D journey (three.js): scroll-pinned devices + inside room */
 const DEV=[
  {n:'Phone',t:'Prajna',d:'An open-source AI answer engine that searches, reads and answers with its sources. Live on the web.',l:['Open Prajna ↗','https://prajna-ai-search.onrender.com']},
- {n:'Tablet',t:'Step-free NYC',d:'All 17,556 journeys between 133 step-free subway stations, modelled as a graph. Five chokepoints found.'},
+ {n:'Tablet',t:'Step-free NYC',d:'All 17,556 journeys between 133 step-free subway stations, modelled as a graph. Charts from the live analysis.',l:['Open the analysis ↗','https://pateldixit28603.github.io/nyc-subway-step-free-reachability/']},
  {n:'Laptop',t:'Six Pillars',d:'The KPI scorecard and Power BI dashboards behind a youth nonprofit’s participant data system.'},
  {n:'Headset',t:'Same work, in VR.',d:'Every project, in a room you can stand inside. Keep scrolling to step in.'},
  {n:'Inside',t:'Everything I’ve built, all around you.',d:'Scroll or drag to look around. Every screen is a real project.'}];
@@ -1022,11 +1057,17 @@ let jStep=-1;const jUI=sf=>{const i=Math.min(4,Math.floor(sf));if(i!==jStep){jSt
 function canvasTex(W,H,draw){const c=document.createElement('canvas');c.width=W;c.height=H;const x=c.getContext('2d');draw(x,W,H);const t=new THREE.CanvasTexture(c);t.encoding=THREE.sRGBEncoding;t.anisotropy=8;return t}
 const RR=(x,X,Y,w,h,r,f)=>{x.beginPath();x.roundRect(X,Y,w,h,r);x.fillStyle=f;x.fill()},TT=(x,s,X,Y,f,font,al='left')=>{x.fillStyle=f;x.font=font;x.textAlign=al;x.fillText(s,X,Y)};
 function screenTex(kind){const BL='#4b3fd6',INK='#1f1a4d',MU='#8a88a6',LN='#e9e7f2';
- if(kind==='phone')return canvasTex(1000,2100,(x,W,H)=>{x.fillStyle='#fbfaff';x.fillRect(0,0,W,H);TT(x,'9:41',90,92,INK,'600 40px Geist');TT(x,'Prajna',70,250,INK,'800 84px Geist');TT(x,'Ask anything. Get answers with sources.',70,320,MU,'34px Geist');
+ if(kind==='phone')return canvasTex(1000,4200,(x,W,H0)=>{const H=2100;x.fillStyle='#fbfaff';x.fillRect(0,0,W,H);TT(x,'9:41',90,92,INK,'600 40px Geist');TT(x,'Prajna',70,250,INK,'800 84px Geist');TT(x,'Ask anything. Get answers with sources.',70,320,MU,'34px Geist');
   RR(x,60,380,W-120,130,65,'#fff');x.strokeStyle=LN;x.lineWidth=4;x.stroke();TT(x,'What is retrieval-augmented generation?',110,460,INK,'34px Geist');
   RR(x,60,560,W-120,820,40,'#fff');TT(x,'Answer',110,640,BL,'600 32px Geist');['RAG pairs a language model with a search','step: it retrieves relevant passages first,','then writes an answer grounded in them,','and cites where each fact came from.'].forEach((l,i)=>TT(x,l,110,720+i*62,INK,'36px Geist'));
   [0.9,0.75,0.85].forEach((w,i)=>RR(x,110,1010+i*60,(W-220)*w,24,12,'#e4e1f3'));TT(x,'Sources',110,1240,MU,'30px Geist');['wikipedia','arxiv','openalex'].forEach((s,i)=>{RR(x,110+i*270,1270,250,76,38,'#efedff');TT(x,s,235+i*270,1320,BL,'28px Geist','center')});
-  RR(x,60,1440,W-120,420,40,'#fff');TT(x,'Related',110,1510,MU,'30px Geist');['RAG vs fine-tuning','Vector databases explained','Chunking long PDFs'].forEach((q,i)=>{TT(x,q,110,1590+i*90,INK,'34px Geist');RR(x,110,1615+i*90,W-220,2,0,LN)});RR(x,W/2-150,H-50,300,10,5,'#c9c6da')});
+  RR(x,60,1440,W-120,420,40,'#fff');TT(x,'Related',110,1510,MU,'30px Geist');['RAG vs fine-tuning','Vector databases explained','Chunking long PDFs'].forEach((q,i)=>{TT(x,q,110,1590+i*90,INK,'34px Geist');RR(x,110,1615+i*90,W-220,2,0,LN)});
+  TT(x,'Follow-up',70,1960,MU,'600 30px Geist');RR(x,60,1990,W-120,130,65,'#fff');x.strokeStyle=LN;x.lineWidth=4;x.stroke();TT(x,'How is RAG different from fine-tuning?',110,2070,INK,'34px Geist');
+  RR(x,60,2170,W-120,900,40,'#fff');TT(x,'Answer',110,2250,BL,'600 32px Geist');['Fine-tuning changes the model weights so','it learns a style or a task. RAG leaves the','model as it is and gives it fresh documents','at question time, so answers stay current','and every claim can be traced to a source.'].forEach((l,i)=>TT(x,l,110,2330+i*62,INK,'36px Geist'));
+  RR(x,110,2680,W-220,300,28,'#f3f1ff');TT(x,'RAG',170,2760,BL,'700 40px Geist');TT(x,'Fine-tuning',W/2+40,2760,INK,'700 40px Geist');[['fresh data','fixed data'],['cites sources','no citations'],['cheap to update','retrain to update']].forEach((r,i)=>{TT(x,'✓ '+r[0],170,2830+i*50,INK,'30px Geist');TT(x,'· '+r[1],W/2+40,2830+i*50,MU,'30px Geist')});
+  TT(x,'Sources',110,3150,MU,'30px Geist');['arxiv','openalex','docs'].forEach((s2,i)=>{RR(x,110+i*270,3180,250,76,38,'#efedff');TT(x,s2,235+i*270,3230,BL,'28px Geist','center')});
+  RR(x,60,3330,W-120,620,40,'#fff');TT(x,'Trending on Prajna',110,3410,MU,'30px Geist');['Vector search in plain English','What is a knowledge graph?','How do embeddings work?','Open models vs closed models','Evaluating LLM answers'].forEach((q,i)=>{TT(x,q,110,3500+i*90,INK,'34px Geist');RR(x,110,3525+i*90,W-220,2,0,LN)});
+  RR(x,W/2-150,H0-50,300,10,5,'#c9c6da')});
  if(kind==='tablet')return canvasTex(1600,1150,(x,W,H)=>{x.fillStyle='#fbfaff';x.fillRect(0,0,W,H);TT(x,'Step-free reachability · NYC subway',60,90,INK,'700 46px Geist');TT(x,'Python · GTFS · elevator feeds · route-layered graph',60,140,MU,'28px Geist');
   x.strokeStyle='#ebe9f5';x.lineWidth=2;for(let i=0;i<12;i++){x.beginPath();x.moveTo(60,200+i*55);x.lineTo(1000,200+i*55);x.stroke()}
   [['#4b3fd6',[[90,300],[300,360],[520,330],[760,440],[960,400]]],['#e0533d',[[120,800],[330,680],[520,580],[720,500],[950,260]]],['#0f7b6c',[[80,560],[300,580],[520,580],[780,640],[980,700]]]].forEach(([c,p])=>{x.strokeStyle=c;x.lineWidth=14;x.lineJoin='round';x.beginPath();p.forEach((q,i)=>i?x.lineTo(...q):x.moveTo(...q));x.stroke();p.forEach(q=>{x.beginPath();x.arc(q[0],q[1],16,0,7);x.fillStyle='#fff';x.fill();x.lineWidth=7;x.stroke()})});
@@ -1071,6 +1112,17 @@ function initDevices(){const T=THREE,cv=$('#dcv'),stg=$('#stage');
  const rd=new T.WebGLRenderer({canvas:cv,antialias:true,alpha:true});rd.setPixelRatio(Math.min(devicePixelRatio,1.35));rd.outputEncoding=T.sRGBEncoding;rd.toneMapping=T.ACESFilmicToneMapping;rd.toneMappingExposure=1.08;
  const sc=new T.Scene();const pm=new T.PMREMGenerator(rd);sc.environment=pm.fromScene(new T.RoomEnvironment(),.04).texture;
  const cam=new T.PerspectiveCamera(32,1,.05,200);
+ const silkM=new T.ShaderMaterial({uniforms:{t:{value:0},asp:{value:1},dk:{value:0},o:{value:1}},transparent:false,depthWrite:false,depthTest:false,toneMapped:false,
+  vertexShader:'varying vec2 v;void main(){v=uv;gl_Position=vec4(position.xy,.999,1.);}',
+  fragmentShader:`uniform float t,asp,dk,o;varying vec2 v;
+  void main(){vec2 p=(v-.5)*vec2(asp,1.)*2.2;float tt=t*.07;
+   float f=sin(p.x*1.15+sin(p.y*1.6+tt*2.6)*1.5+tt*1.8)+.8*sin(p.y*1.9+sin(p.x*1.3-tt*2.1)*1.3-tt);
+   float s=sin(f*2.1);float ridge=pow(1.-abs(s),10.);float shade=smoothstep(-.9,.9,s);
+   vec3 lo=mix(vec3(.70,.73,.90),vec3(.05,.05,.11),dk),hi=mix(vec3(.955,.95,.94),vec3(.13,.13,.24),dk);
+   vec3 c=mix(lo,hi,shade);c+=ridge*mix(vec3(.05),vec3(.10,.10,.22),dk);
+   c=mix(c,hi,.25*smoothstep(.2,1.,length(v-vec2(.5,.45))));
+   gl_FragColor=vec4(c,1.);}`});
+ const silk=new T.Mesh(new T.PlaneGeometry(2,2),silkM);silk.frustumCulled=false;silk.renderOrder=-100;sc.add(silk);window.__silk=silkM;
  const key=new T.DirectionalLight(0xffffff,1.6);key.position.set(3,6,7);sc.add(key);const fill=new T.DirectionalLight(0xc9c2ff,.8);fill.position.set(-6,2,-4);sc.add(fill);const top2=new T.DirectionalLight(0xffffff,.7);top2.position.set(0,9,-2);sc.add(top2);const rimL2=new T.DirectionalLight(0xf3c9ff,.9);rimL2.position.set(-3,1,-6);sc.add(rimL2);
  const RB=T.RoundedBoxGeometry,P=o=>new T.MeshPhysicalMaterial(o);
  const titan=P({color:0x2a2c31,metalness:.85,roughness:.28,clearcoat:.6}),black=P({color:0x0b0c0f,metalness:.4,roughness:.15,clearcoat:1}),grey=P({color:0x8c9098,metalness:.9,roughness:.32,clearcoat:.4}),white=P({color:0xf2f2f0,roughness:.38,clearcoat:.5}),strap=P({color:0x6b6f78,roughness:.6,metalness:.1}),fabric=P({color:0x1e2027,roughness:1});
@@ -1090,7 +1142,7 @@ function initDevices(){const T=THREE,cv=$('#dcv'),stg=$('#stage');
  {const g=new T.Group();const W=1.0,H=2.06,D=.105;
   g.add(slab(W,H,D,.17,.03,frameTi));
   const front=flat(W-.035,H-.035,.155,P({color:0x020203,roughness:.06,clearcoat:1}));front.position.z=D/2+.001;g.add(front);
-  const s1=new T.Mesh(new T.ShapeGeometry(rrShape(W-.085,H-.085,.13),24),screenM(screenTex('phone')));
+  const phT=screenTex('phone');phT.repeat.set(1,.5);phT.offset.y=.5;window.__phT=phT;const s1=new T.Mesh(new T.ShapeGeometry(rrShape(W-.085,H-.085,.13),24),screenM(phT));
   {const uv=s1.geometry.attributes.uv,pos=s1.geometry.attributes.position;for(let i=0;i<uv.count;i++)uv.setXY(i,(pos.getX(i)+(W-.085)/2)/(W-.085),(pos.getY(i)+(H-.085)/2)/(H-.085))}
   s1.position.z=D/2+.002;g.add(s1);const gt=flat(W-.04,H-.04,.15,glassTop);gt.position.z=D/2+.004;g.add(gt);
   const isl=flat(.28,.08,.04,P({color:0x000000,roughness:.2}));isl.position.set(0,H/2-.13,D/2+.005);g.add(isl);
@@ -1104,7 +1156,10 @@ function initDevices(){const T=THREE,cv=$('#dcv'),stg=$('#stage');
  // TABLET (landscape, space grey)
  {const g=new T.Group();const W=2.95,H=2.08,D=.062;g.add(slab(W,H,D,.12,.02,spaceBlk));
   const front=flat(W-.02,H-.02,.11,P({color:0x020203,roughness:.06,clearcoat:1}));front.position.z=D/2+.001;g.add(front);
-  const s1=new T.Mesh(new T.PlaneGeometry(W-.16,H-.16),screenM(screenTex('tablet')));s1.position.z=D/2+.002;g.add(s1);const gt=flat(W-.03,H-.03,.1,glassTop);gt.position.z=D/2+.004;g.add(gt);
+  const s1=new T.Mesh(new T.PlaneGeometry(W-.16,H-.16),screenM(screenTex('tablet')));s1.position.z=D/2+.002;g.add(s1);
+  {const ov=new T.Mesh(s1.geometry,new T.MeshBasicMaterial({transparent:true,opacity:0,toneMapped:false,depthWrite:false}));ov.position.z=D/2+.0028;g.add(ov);
+   const texs=[s1.material.map];['sf-matrix','sf-map','sf-average'].forEach(n=>{const im=new Image();im.onload=()=>{texs.push(canvasTex(1600,1150,(x,W2,H2)=>{x.fillStyle='#e8e8e3';x.fillRect(0,0,W2,H2);const k=Math.min(W2/im.width,H2/im.height)*.98;x.drawImage(im,(W2-im.width*k)/2,(H2-im.height*k)/2,im.width*k,im.height*k)}))};im.src='proj/'+n+'.webp'});
+   window.__tabCyc={s1,ov,texs,i:0,t:0}}const gt=flat(W-.03,H-.03,.1,glassTop);gt.position.z=D/2+.004;g.add(gt);
   const fc=new T.Mesh(new T.CircleGeometry(.012,12),lensBlack);fc.position.set(0,H/2-.04,D/2+.005);g.add(fc);
   const L=lens(.07,g);L.position.set(-W/2+.2,H/2-.2,-D/2-.012);L.rotation.y=Math.PI;
   mk(g,3.6,1.1,0)}
@@ -1189,7 +1244,11 @@ function initDevices(){const T=THREE,cv=$('#dcv'),stg=$('#stage');
    const h=d.userData.hold;h.rotation.y=-.45+dd*1.3+spin+(calm?0:mx*.5);h.rotation.x=(calm?0:my*.18)+(i===2?-.12:0);h.position.y=d.userData.baseY+(calm?0:Math.sin(now/1100+i)*.06);
    d.userData.sh.material.opacity=e*.9;d.userData.sh.scale.setScalar(1-Math.sin(now/1100+i)*.05);
    const hg=h.children[0].userData.hinge;if(hg){const o=Math.max(0,Math.min(1,(a-.15)/.45));hg.rotation.x=Math.PI/2*(1-o)-.32*o}});
-  const ins=Math.max(0,Math.min(1,(sf-3.88)/.45)),ie=ease(ins);room.visible=ins>0;skyM.uniforms.o.value=ie;starM.opacity=ie*.9;ringM.opacity=ie*.35;panelMs.forEach(m=>m.opacity=ie);floorM.opacity=ie*.55;dustM.opacity=ie*.8;
+  const ins=Math.max(0,Math.min(1,(sf-3.88)/.45)),ie=ease(ins);
+  {const sm=window.__silk;sm.uniforms.t.value=calm?0:now/1000;sm.uniforms.asp.value=cv.clientWidth/Math.max(1,cv.clientHeight);sm.uniforms.dk.value=document.documentElement.dataset.theme==='dark'?1:0;silk.visible=ie<.5}
+  if(window.__phT&&!calm){const c=(now/1000)%16,u=c<2?0:c<7?(c-2)/5:c<9?1:c<14?1-(c-9)/5:0;window.__phT.offset.y=.5-.5*(u<.5?2*u*u:1-Math.pow(-2*u+2,2)/2)}
+  {const tc=window.__tabCyc;if(tc&&tc.texs.length>1){tc.t+=dt;if(tc.t>4.2&&tc.ov.material.opacity===0){tc.ov.material.map=tc.texs[(tc.i+1)%tc.texs.length];tc.ov.material.needsUpdate=true;tc.ov.material.opacity=.001}
+   if(tc.ov.material.opacity>0){tc.ov.material.opacity=Math.min(1,tc.ov.material.opacity+dt*2.2);if(tc.ov.material.opacity>=1){tc.i=(tc.i+1)%tc.texs.length;tc.s1.material.map=tc.texs[tc.i];tc.s1.material.needsUpdate=true;tc.ov.material.opacity=0;tc.t=0}}}}room.visible=ins>0;skyM.uniforms.o.value=ie;starM.opacity=ie*.9;ringM.opacity=ie*.35;panelMs.forEach(m=>m.opacity=ie);floorM.opacity=ie*.55;dustM.opacity=ie*.8;
   if(ins>0){const tt=performance.now()/1000;skyM.uniforms.t.value=tt;reflM.forEach(m=>m.opacity=ie*.2);haloMs.forEach((m,k)=>m.opacity=ie*(.32+.14*Math.sin(tt*1.4+k)));beamMs.forEach((m,k)=>m.opacity=ie*(.22+.1*Math.sin(tt*.9+k*1.7)));holoM.opacity=ie*.5;holo.rotation.y=tt*.06;holo2.rotation.y=-tt*.11}
   if(ins>0){const ar=dg.attributes.position.array;for(let k=1;k<ar.length;k+=3){ar[k]+=dt*.12;if(ar[k]>3.6)ar[k]=-1.6}dg.attributes.position.needsUpdate=true;dust.rotation.y+=dt*.01}
   let hit=null;if(ie>.6&&!drag){ndc.set(mx*2,-my*2);ray.setFromCamera(ndc,cam);const hs=ray.intersectObjects(panelMeshes,false);if(hs.length)hit=hs[0].object}
@@ -1241,7 +1300,13 @@ function initGalaxy(){const T=THREE,cv=$('#galaxy');let rd;try{rd=new T.WebGLRen
 (function waitG(n){if(window.THREE){initGalaxy();return}if(n<300)setTimeout(()=>waitG(n+1),100)})(0);
 
 /* how-I-work steps */
-const sIO=new IntersectionObserver(es=>es.forEach(e=>e.target.classList.toggle('on',e.isIntersecting)),{rootMargin:'-35% 0px -35% 0px'});$$('#sl>div').forEach(d=>sIO.observe(d));
+{const bw=$('#bigw'),W=['Listen','→','Map','→','Ship','→','Measure','→','Listen'];bw.innerHTML=W.map(w=>`<span class="bw">${w}</span>`).join('');
+ const ws=[...bw.children],how=$('#how'),st=$$('#sl>div');
+ const run=()=>{const r=how.getBoundingClientRect();if(r.bottom>-200&&r.top<innerHeight+200){const p=Math.max(0,Math.min(1,(innerHeight-r.top)/(innerHeight+r.height*.75)));
+  const span=bw.scrollWidth-innerWidth*.55;bw.style.transform=`translateX(${-p*span}px)`;const head=innerWidth*.6;
+  ws.forEach(w=>{const b=w.getBoundingClientRect();w.style.setProperty('--f',Math.max(0,Math.min(1,(head-b.left)/b.width)).toFixed(3))});
+  st.forEach((d,k)=>d.classList.toggle('on',p>.22+k*.11))}requestAnimationFrame(run)};
+ if(reduce){ws.forEach(w=>w.style.setProperty('--f',1));st.forEach(d=>d.classList.add('on'))}else run()}
 
 /* path svg */
 const NODES=[['Data science','2022',470,400],['Backend','2023',90,330],['Cloud','2025',170,210],['Analytics','2025',440,150],['NYC scale','2026',240,40]];
@@ -1348,6 +1413,22 @@ dial.addEventListener('click',()=>goT(tg+1));
  const AW=['EC2','S3','EBS','EFS','Lambda','CloudFront','API Gateway','KMS','RDS','DynamoDB','AWS CLI','CloudTrail','VPC design','ECS / EKS','Shield','WAF','Config','Elastic Beanstalk','Glacier','Route 53','ELB','IoT','Machine Learning','Analytics'];
  $('#awr').innerHTML=[...AW,...AW].map(x=>`<span>${x}</span>`).join('');
 })();
+
+/* Apple-style scroll choreography */
+{const sc=$('#scrub');if(sc){const walk=n=>[...n.childNodes].forEach(c=>{if(c.nodeType===3){const f=document.createDocumentFragment();c.textContent.split(/(\s+)/).forEach(w=>{if(!w)return;if(/^\s+$/.test(w)){f.appendChild(document.createTextNode(w));return}const s=document.createElement('span');s.className='sw';s.textContent=w;f.appendChild(s)});c.replaceWith(f)}else if(c.nodeType===1)walk(c)});walk(sc)}
+ const sws=sc?[...sc.querySelectorAll('.sw')]:[];if(reduce)sws.forEach(w=>w.classList.add('on'));
+ const FAN=[['proj/ds-overview.webp','Downstream'],['img/prajna-shot.webp','Prajna AI Search'],['proj/sf-map.webp','Step-free NYC'],['img/w-aspire.webp','Aspire High data system'],['gdg/team.webp','GDG NYC · DevFest 2025']];
+ const fan=$('#fan');let order=FAN.map((_,i)=>i);
+ const drawFan=()=>{fan.querySelectorAll('.fc').forEach(c=>c.style.setProperty('--i',order.indexOf(+c.dataset.k)))};
+ fan.innerHTML=FAN.map((f,i)=>`<figure class="fc" data-k="${i}"><img src="${f[0]}" alt="${esc(f[1])}" loading="lazy" decoding="async"><figcaption>${esc(f[1])}</figcaption></figure>`).join('');drawFan();
+ fan.addEventListener('click',e=>{const c=e.target.closest('.fc');if(!c)return;const k=+c.dataset.k;order=[k,...order.filter(x=>x!==k)];drawFan()});
+ const fl=$('#flagship'),hero=$('#top .hg');
+ const loop=()=>{const H=innerHeight;
+  if(sc){const r=sc.getBoundingClientRect();if(r.top<H&&r.bottom>0){const p=Math.max(0,Math.min(1,(H*.82-r.top)/(r.height+H*.32)));const n=p*sws.length*1.05;sws.forEach((w,i)=>w.classList.toggle('on',i<n))}}
+  if(fl){const r=fl.getBoundingClientRect();if(r.top<H*1.2&&r.bottom>0){const k=Math.max(0,Math.min(1,1-(H-r.top)/(H*.85)));fl.style.setProperty('--k',k.toFixed(4));fl.style.setProperty('--o',Math.max(0,Math.min(1,1.6-k*2.6)).toFixed(3))}}
+  if(hero&&scrollY<H*1.3){const p=Math.min(1,scrollY/H);hero.style.transform=`translateY(${p*70}px) scale(${1-p*.07})`;hero.style.opacity=(1-p*.75).toFixed(3)}
+  requestAnimationFrame(loop)};
+ if(!reduce)loop();else{fl&&fl.style.setProperty('--k',0)}}
 /* archive */
 const AR=[['Data','Downstream: Dam Risk Platform','16,323 high-hazard dams; ZIP search, 0–100 screening score, downstream river tracing.','https://claude.ai/artifact/8U2CQCHc9m6f9KKKnV4srr'],['Data','Step-Free Reachability','17,556 journeys, 133 stations, 5 chokepoints; outage archive every 15 min.'],['Data','Aspire High Data System','Airtable + Looker Studio + Power BI across seven program streams.'],['BI','Credit Card Dashboard','SQL to Power BI; 28.8% weekly revenue growth insight.'],['AI','QuickQuest','LangChain RAG over PDF knowledge bases with OpenAI and a vector DB.'],['AI','Prajna AI Search','Open-source AI answer engine with sources.','https://prajna-ai-search.onrender.com'],['Web','Downstream','High-hazard dams upstream of your home, from the National Inventory of Dams.','https://github.com/pateldixit28603/downstream'],['Web','Aspire High Website','Public site and staff portal on GitHub Pages.','https://pateldixit28603.github.io/aspire-high'],['Coursework','CampusKart','Full-stack marketplace; Jenkins CI/CD on AWS EC2.'],['ML','Stock Forecasting','50,000+ records; regression models at 70–75% accuracy.']];
 const AC=['All','Data','BI','AI','Web','ML','Coursework'];let ac='All';
@@ -1652,7 +1733,7 @@ if(!reduce){const split=el=>{const walk=n=>{[...n.childNodes].forEach(c=>{if(c.n
  const hs=$$('main h2').filter(h=>!h.closest('.jr'));hs.forEach(split);
  const io2=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add(e.target.tagName==='H2'?'rv-in':'in');io2.unobserve(e.target)}}),{threshold:.15,rootMargin:'0px 0px -8% 0px'});
  hs.forEach(h=>io2.observe(h));
- const groups=['.pc','.fs>div','.ft>div','.arow','.tl details','.steps2','.lab .net','.lab .side','.cz>div:first-child','.ccards','.skh','.box','.dial'];
+ const groups=['main section:not(#top):not(#flagship) .lede','.nowp','.nowl','.fan','.lpc','.skm>div','.aws','.qt','.pc','.fs>div','.ft>div','.arow','.tl details','.steps2','.lab .net','.lab .side','.cz>div:first-child','.ccards','.skh','.box','.dial'];
  groups.forEach(sel=>$$(sel).forEach((el,k)=>{el.classList.add('rvc');el.style.transitionDelay=(k%6*.07)+'s';io2.observe(el)}));
  setTimeout(()=>$$('.rvc').forEach(el=>{if(el.getBoundingClientRect().top<innerHeight)el.classList.add('in')}),1600)}
 /* hero orbs parallax */
