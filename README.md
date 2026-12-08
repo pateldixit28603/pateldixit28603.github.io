@@ -10,7 +10,8 @@ Personal portfolio of **Dixit Jayesh Patel**, a data analyst in New York working
 - **Prajna**: my open-source AI answer engine ([live](https://prajna-ai-search.onrender.com) · [code](https://github.com/pateldixit28603/prajna-ai-search)).
 - **GitHub activity**: repositories, languages and commits, read live from the GitHub API when the site loads.
 - **DevFest NYC 2025**: my Creative Studio volunteer work with Google Developer Groups NYC.
-- **3D and WebGL**: device models, a walk-in project room and a data-point portrait, built with three.js.
+- **Certifications**: AWS Solutions Architect – Associate and Cloud Practitioner, plus 12 more credentials in cloud, AI, data and security, each with a verification link.
+- **3D and WebGL**: a chip intro with bloom and depth of field, device models, a 360° walk-in project room and a data-point portrait, built with three.js.
 
 ## How it runs
 

@@ -111,6 +111,18 @@ html{scroll-padding-top:90px;scroll-behavior:smooth}
 .im{border-top:1px solid var(--line);padding:12px 0}.imh{display:flex;justify-content:space-between;gap:10px}.imh span{font-size:12px;color:var(--mute)}.imt{font-size:13px;color:var(--blue);margin-top:2px}.im p{margin:6px 0;font-size:14.5px;white-space:pre-wrap}.ima a{font-size:13px}
 .idel{border:1px solid var(--line);background:none;color:var(--mute);font-size:12px;border-radius:99px;padding:5px 12px;margin:4px 0 10px;cursor:pointer}
 .tpnote{display:block;margin-top:10px;font-size:12.5px;color:var(--mute)}
+.crw{margin-top:70px}.crh{display:flex;justify-content:space-between;align-items:end;gap:18px;flex-wrap:wrap}.crh .czh{margin:0}
+.crf{display:flex;gap:4px;flex-wrap:wrap;padding:4px;border-radius:99px;border:1px solid var(--line);background:var(--glass)}.crf button{border:0;background:none;color:var(--mute);font:500 13px Geist;padding:8px 14px;border-radius:99px;cursor:pointer}.crf button.on{background:var(--ink);color:var(--bg)}
+.crg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:22px;perspective:1200px}
+.cr{position:relative;display:grid;grid-template-columns:46px 1fr;grid-template-rows:auto auto 1fr auto;column-gap:14px;row-gap:4px;padding:18px;border-radius:20px;text-decoration:none;color:inherit;transform:rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transition:transform .35s cubic-bezier(.2,.75,.2,1),box-shadow .35s,opacity .35s}
+.cr:hover{box-shadow:0 1px 0 #fff inset,0 30px 50px -30px #4b3fd680}
+.cr.off{display:none}
+.cr .lg{grid-row:1/5;width:46px;height:46px;border-radius:13px;display:grid;place-items:center;font:800 14px Geist;letter-spacing:-.02em;box-shadow:0 10px 20px -10px #0006}
+.cr .ct2{font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--mute)}
+.cr strong{font-size:16px;font-weight:600;line-height:1.3;letter-spacing:-.01em}
+.cr .is{font-size:13.5px;color:var(--mute)}
+.cr .vf2{font-size:11.5px;color:var(--blue);margin-top:6px}
+@media(max-width:960px){.crg{grid-template-columns:1fr 1fr}}@media(max-width:620px){.crg{grid-template-columns:1fr}}
 /* light theme: clean white, quiet decoration */
 :root[data-theme=light] .orbs .o2,:root[data-theme=light] .orbs .o3,:root[data-theme=light] .orbs .o4{display:none}
 :root[data-theme=light] .orbs .o1>div{opacity:.35}
@@ -681,12 +693,17 @@ html{scroll-padding-top:90px;scroll-behavior:smooth}
     <div><h3 class="czh">Certified, <b>and still learning.</b></h3><p class="lede" style="font-size:16px">The cloud foundation under every pipeline and dashboard I build. Both credentials are verifiable on Credly.</p></div>
     <div class="hang">
       <div class="hb" style="--d:0s"><i></i><img class="badge3" src="badge-saa.png" alt="AWS Certified Solutions Architect – Associate badge" width="180" height="180"><span class="mono vd"><u></u>Valid to Apr 2028</span></div>
-      <div class="hb" style="--d:-1.3s;margin-top:40px"><i style="height:110px"></i><img class="badge3" src="badge-cp.png" alt="AWS Certified Cloud Practitioner badge" width="180" height="180"><span class="mono vd"><u></u>Valid to Apr 2028</span></div>
+      <div class="hb" style="--d:-1.3s;margin-top:40px"><i style="height:110px"></i><img class="badge3" src="badge-cp.png" alt="AWS Certified Cloud Practitioner badge" width="180" height="180"><span class="mono vd"><u></u>Valid to Mar 2028</span></div>
     </div>
   </div>
   <div class="ccards">
     <div class="cc glass" style="--r:-1.5deg"><span class="mono">Amazon Web Services · Issued Apr 6, 2025</span><strong>AWS Solutions Architect – Associate</strong><p>Designing resilient, cost-aware architectures: S3, RDS, EC2, Lambda, API Gateway, IAM, CloudFormation.</p><a class="vf" href="https://www.credly.com/badges/0ac4bf44-2b62-4b81-9fdd-f76c076cc5f4/public_url">Verify on Credly ↗</a></div>
     <div class="cc glass" style="--r:7deg"><span class="mono">Amazon Web Services · Issued Mar 23, 2025</span><strong>AWS Cloud Practitioner</strong><p>Cloud fundamentals, security, pricing and the shared responsibility model.</p><a class="vf" href="https://www.credly.com/badges/94b363f8-66ba-4f4c-a103-7c593a7313a2/public_url">Verify on Credly ↗</a></div>
+  </div>
+  <div class="crw">
+    <div class="crh"><h3 class="czh">Beyond AWS, <b>12 more credentials.</b></h3>
+      <div class="crf" role="group" aria-label="Filter credentials"><button type="button" class="on" data-f="all">All</button><button type="button" data-f="ai">Cloud &amp; AI</button><button type="button" data-f="data">Data</button><button type="button" data-f="sec">Security &amp; engineering</button><button type="button" data-f="pro">Professional</button></div></div>
+    <div class="crg" id="crg"><a class="cr glass" data-c="ai" href="https://www.credly.com/badges/9b6fffab-d786-4d83-9b40-93d9a4e14046" target="_blank" rel="noopener"><span class="lg" style="color:#ff9900;background:#232f3e">aws</span><span class="ct2 mono">Cloud & AI · Mar 2025</span><strong>AWS Educate: Introduction to Generative AI</strong><span class="is">Amazon Web Services</span><span class="vf2 mono">Verify ↗</span></a><a class="cr glass" data-c="ai" href="https://www.credly.com/badges/5682feb9-0fe8-4b6a-9192-c78c4cb42c42" target="_blank" rel="noopener"><span class="lg" style="color:#ff9900;background:#232f3e">aws</span><span class="ct2 mono">Cloud & AI · Mar 2025</span><strong>AWS Educate: Machine Learning Foundations</strong><span class="is">Amazon Web Services</span><span class="vf2 mono">Verify ↗</span></a><a class="cr glass" data-c="data" href="https://www.linkedin.com/learning/certificates/18d3ac84599c133e556954ddfda78007f1d312a5ab72c3b50dfb7e33a2c9f890" target="_blank" rel="noopener"><span class="lg" style="color:#ffffff;background:#0a66c2">in</span><span class="ct2 mono">Data & analytics · Mar 2025</span><strong>Advanced SQL for Query Tuning and Performance Optimization</strong><span class="is">LinkedIn Learning</span><span class="vf2 mono">Verify ↗</span></a><a class="cr glass" data-c="data" href="https://coursera.org/verify/professional-cert/SUCM5XMW2YQE" target="_blank" rel="noopener"><span class="lg" style="color:#ffffff;background:#0056d2">C</span><span class="ct2 mono">Data & analytics · Sep 2023</span><strong>Google Data Analytics Professional Certificate</strong><span class="is">Coursera</span><span class="vf2 mono">Verify ↗</span></a><a class="cr glass" data-c="data" href="https://forage-uploads-prod.s3.amazonaws.com/completion-certificates/Quantium/NkaC7knWtjSbi6aYv_Quantium_BwuP52Xwa7xjX47Hx_1727294300943_completion_certificate.pdf" target="_blank" rel="noopener"><span class="lg" style="color:#ffffff;background:#2a3fe0">F</span><span class="ct2 mono">Data & analytics · Sep 2024</span><strong>Quantium: Data Analytics Job Simulation</strong><span class="is">Forage</span><span class="vf2 mono">Verify ↗</span></a><a class="cr glass" data-c="data" href="https://forage-uploads-prod.s3.amazonaws.com/completion-certificates/Tata/MyXvBcppsW2FkNYCX_Tata%20Group_BwuP52Xwa7xjX47Hx_1726432847119_completion_certificate.pdf" target="_blank" rel="noopener"><span class="lg" style="color:#ffffff;background:#2a3fe0">F</span><span class="ct2 mono">Data & analytics · Sep 2024</span><strong>Tata Group: Data Visualisation Job Simulation</strong><span class="is">Forage</span><span class="vf2 mono">Verify ↗</span></a><a class="cr glass" data-c="data" href="https://forage-uploads-prod.s3.amazonaws.com/completion-certificates/British%20Airways/NjynCWzGSaWXQCxSX_British%20Airways_BwuP52Xwa7xjX47Hx_1727292641274_completion_certificate.pdf" target="_blank" rel="noopener"><span class="lg" style="color:#ffffff;background:#2a3fe0">F</span><span class="ct2 mono">Data & analytics · Sep 2024</span><strong>British Airways: Data Science Job Simulation</strong><span class="is">Forage</span><span class="vf2 mono">Verify ↗</span></a><a class="cr glass" data-c="sec" href="https://www.linkedin.com/learning/certificates/6016df2cb2a07a91ff8fc6245f39360a6b837285af979f2ae51370eec7859edb" target="_blank" rel="noopener"><span class="lg" style="color:#ffffff;background:#0a66c2">in</span><span class="ct2 mono">Security & engineering · Mar 2025</span><strong>Artificial Intelligence for Cybersecurity</strong><span class="is">LinkedIn Learning · PMI recognised</span><span class="vf2 mono">Verify ↗</span></a><a class="cr glass" data-c="sec" href="https://www.linkedin.com/learning/certificates/492d066488ad5e7b78f294ab7841742d4cbce44e1f31d225f7e0ce03cea59d37" target="_blank" rel="noopener"><span class="lg" style="color:#ffffff;background:#0a66c2">in</span><span class="ct2 mono">Security & engineering · Mar 2025</span><strong>Cybersecurity with Cloud Computing</strong><span class="is">LinkedIn Learning · IIBA and NASBA recognised</span><span class="vf2 mono">Verify ↗</span></a><a class="cr glass" data-c="sec" href="https://forage-uploads-prod.s3.amazonaws.com/completion-certificates/J.P.%20Morgan/R5iK7HMxJGBgaSbvk_J.P.%20Morgan_BwuP52Xwa7xjX47Hx_1726795543181_completion_certificate.pdf" target="_blank" rel="noopener"><span class="lg" style="color:#ffffff;background:#2a3fe0">F</span><span class="ct2 mono">Security & engineering · Sep 2024</span><strong>J.P. Morgan: Software Engineering Job Simulation</strong><span class="is">Forage</span><span class="vf2 mono">Verify ↗</span></a><a class="cr glass" data-c="pro" href="https://www.linkedin.com/learning/certificates/08c6abdb8c7ea656a4a2cb94c8975a6eb56daa6ec292c1cf05785aa079568b46" target="_blank" rel="noopener"><span class="lg" style="color:#ffffff;background:#0a66c2">in</span><span class="ct2 mono">Professional · Mar 2025</span><strong>Design a Compelling Presentation</strong><span class="is">LinkedIn Learning</span><span class="vf2 mono">Verify ↗</span></a><a class="cr glass" data-c="pro" href="https://www.credly.com/badges/4a11acd6-d9b4-4123-ab7c-3c753892b6f5" target="_blank" rel="noopener"><span class="lg" style="color:#0b2a5b;background:#ffc72c">PACE</span><span class="ct2 mono">Professional · Oct 2024</span><strong>INSPIRE Professional Readiness Program</strong><span class="is">Pace University</span><span class="vf2 mono">Verify ↗</span></a></div>
   </div>
 </div></section>
 
@@ -795,7 +812,7 @@ footer{padding:clamp(60px,8vw,110px) max(5vw,18px) 30px}
 
 <script src="https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/three@0.147.0/examples/js/geometries/RoundedBoxGeometry.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/three@0.147.0/examples/js/environments/RoomEnvironment.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.147.0/examples/js/environments/RoomEnvironment.js"></script><script src="https://cdn.jsdelivr.net/npm/three@0.147.0/examples/js/shaders/CopyShader.js"></script><script src="https://cdn.jsdelivr.net/npm/three@0.147.0/examples/js/shaders/LuminosityHighPassShader.js"></script><script src="https://cdn.jsdelivr.net/npm/three@0.147.0/examples/js/shaders/BokehShader.js"></script><script src="https://cdn.jsdelivr.net/npm/three@0.147.0/examples/js/postprocessing/EffectComposer.js"></script><script src="https://cdn.jsdelivr.net/npm/three@0.147.0/examples/js/postprocessing/RenderPass.js"></script><script src="https://cdn.jsdelivr.net/npm/three@0.147.0/examples/js/postprocessing/ShaderPass.js"></script><script src="https://cdn.jsdelivr.net/npm/three@0.147.0/examples/js/postprocessing/MaskPass.js"></script><script src="https://cdn.jsdelivr.net/npm/three@0.147.0/examples/js/postprocessing/UnrealBloomPass.js"></script><script src="https://cdn.jsdelivr.net/npm/three@0.147.0/examples/js/postprocessing/BokehPass.js"></script>
 <script>
 {
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
@@ -870,7 +887,7 @@ addEventListener('scroll',()=>{const h=document.documentElement,p=h.scrollTop/(h
  setMode(0)})();
 
 /* ask (AI) */
-const FACTS=`Dixit Jayesh Patel, New York. Data Analyst Intern at Aspire High Youth Development Inc. (May 2025–present): participant data system on Airtable + Looker Studio with role-based access; consolidates Google Forms and Excel into master datasets; Power BI dashboards and Six Pillars KPI scorecard; labelled synthetic test data; grant reporting. Python Developer, Brainy Beam Technologies, Ahmedabad (Jan 2023–Apr 2024): backend for a student academic app — API integration, OTP login, 10+ account features. Data Science & ML Intern, STYPIX (Jun–Jul 2022): cleaned 50,000+ record stock dataset, regression models 70–75% accuracy. MS Computer Science (Data Science), Pace University, May 2026, GPA 3.8. B.Tech Computer Engineering, Silver Oak University, May 2024, GPA 3.81. AWS Solutions Architect – Associate (issued Apr 6, 2025), AWS Cloud Practitioner (issued Mar 23, 2025), both valid to Apr 2028. Projects: Step-Free Reachability Analysis of NYC Subway — 17,556 journeys between 133 step-free stations, five chokepoints, GitHub Actions archiving elevator outages every 15 min; CampusKart capstone (ER models, UML, Jenkins CI/CD on AWS EC2); QuickQuest LangChain RAG over PDFs with OpenAI and a vector DB; Credit Card Power BI dashboard surfacing 28.8% weekly revenue growth; Prajna open-source AI answer engine (live at prajna-ai-search.onrender.com) that pulls open data from Wikipedia, OpenAlex, arXiv and Hacker News, ranks it and writes answers with NVIDIA NIM; Downstream dam-risk open-data site. Skills: Python (Pandas, NumPy, scikit-learn), SQL, MySQL, MongoDB, Airtable, Hadoop, Hive, Power BI (DAX), Looker Studio, Excel, Chart.js, Java, C++, JavaScript, Node.js, AWS (S3, RDS, EC2, Lambda, API Gateway, IAM, CloudFormation), Jenkins, Git, Jira, XGBoost, NLP, LangChain, RAG, OpenAI API. English and Hindi. Open to Data Analyst roles. Volunteer Editor with the Creative Studio at Google Developer Groups (GDG) NYC since 2024: edits podcast and interview episodes and reviews captions and on-screen text; Creative Studio volunteer at DevFest NYC 2025 at Google NYC, St. John's Terminal, on October 3, 2025. Email dixit2862003@gmail.com. LinkedIn: linkedin.com/in/dixitjayeshpatel.`;
+const FACTS=`Dixit Jayesh Patel, New York. Data Analyst Intern at Aspire High Youth Development Inc. (May 2025–present): participant data system on Airtable + Looker Studio with role-based access; consolidates Google Forms and Excel into master datasets; Power BI dashboards and Six Pillars KPI scorecard; labelled synthetic test data; grant reporting. Python Developer, Brainy Beam Technologies, Ahmedabad (Jan 2023–Apr 2024): backend for a student academic app — API integration, OTP login, 10+ account features. Data Science & ML Intern, STYPIX (Jun–Jul 2022): cleaned 50,000+ record stock dataset, regression models 70–75% accuracy. MS Computer Science (Data Science), Pace University, May 2026, GPA 3.8. B.Tech Computer Engineering, Silver Oak University, May 2024, GPA 3.81. AWS Solutions Architect – Associate (issued Apr 6, 2025), AWS Cloud Practitioner (issued Mar 23, 2025), both valid to Apr 2028. Projects: Step-Free Reachability Analysis of NYC Subway — 17,556 journeys between 133 step-free stations, five chokepoints, GitHub Actions archiving elevator outages every 15 min; CampusKart capstone (ER models, UML, Jenkins CI/CD on AWS EC2); QuickQuest LangChain RAG over PDFs with OpenAI and a vector DB; Credit Card Power BI dashboard surfacing 28.8% weekly revenue growth; Prajna open-source AI answer engine (live at prajna-ai-search.onrender.com) that pulls open data from Wikipedia, OpenAlex, arXiv and Hacker News, ranks it and writes answers with NVIDIA NIM; Downstream dam-risk open-data site. Skills: Python (Pandas, NumPy, scikit-learn), SQL, MySQL, MongoDB, Airtable, Hadoop, Hive, Power BI (DAX), Looker Studio, Excel, Chart.js, Java, C++, JavaScript, Node.js, AWS (S3, RDS, EC2, Lambda, API Gateway, IAM, CloudFormation), Jenkins, Git, Jira, XGBoost, NLP, LangChain, RAG, OpenAI API. English and Hindi. Open to Data Analyst roles. Volunteer Editor with the Creative Studio at Google Developer Groups (GDG) NYC since 2024: edits podcast and interview episodes and reviews captions and on-screen text; Creative Studio volunteer at DevFest NYC 2025 at Google NYC, St. John's Terminal, on October 3, 2025. Other credentials: AWS Educate Introduction to Generative AI and Machine Learning Foundations (Mar 2025); LinkedIn Learning: Advanced SQL for Query Tuning and Performance Optimization, Artificial Intelligence for Cybersecurity, Cybersecurity with Cloud Computing, Design a Compelling Presentation (Mar 2025); Google Data Analytics Professional Certificate, Coursera (Sep 2023); Forage job simulations: Quantium Data Analytics, Tata Group Data Visualisation, British Airways Data Science, J.P. Morgan Software Engineering (Sep 2024); Pace University INSPIRE professional readiness program (Oct 2024). Email dixit2862003@gmail.com. LinkedIn: linkedin.com/in/dixitjayeshpatel.`;
 const FAQ=[[/aws|cloud/i,'AWS Certified Solutions Architect – Associate (Apr 2025) and Cloud Practitioner (Mar 2025), both verified on Credly, plus Jenkins CI/CD on EC2.'],[/power ?bi|dashboard|kpi/i,'Power BI with DAX and Looker Studio — including a Six Pillars KPI scorecard at Aspire High and a credit card dashboard that surfaced 28.8% weekly revenue growth.'],[/subway|mta|step|project/i,'The NYC step-free analysis: 17,556 journeys between 133 step-free stations, five chokepoints identified.'],[/hire|role|open|job/i,'Yes — open to Data Analyst roles. Email dixit2862003@gmail.com.'],[/python|sql/i,'Python (Pandas, NumPy, scikit-learn) and SQL across MySQL, MongoDB and Hive.']];
 let sample=null;(window.claude?claude.use('sample'):Promise.resolve(null)).then(s=>sample=s).catch(()=>{});
 let busy=false;
@@ -932,7 +949,7 @@ $('#dst').innerHTML=DEV.map((d,i)=>`<button data-i="${i}" class="${i?'':'on'}"><
 const JR=$('#devices');
 const jProg=()=>{const r=JR.getBoundingClientRect(),tot=JR.offsetHeight-innerHeight;return Math.max(0,Math.min(1,-r.top/tot))};
 $('#dst').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const i=+b.dataset.i,tot=JR.offsetHeight-innerHeight;scrollTo({top:JR.getBoundingClientRect().top+scrollY+tot*(i+.55)/5,behavior:reduce?'auto':'smooth'})});
-let jStep=-1;const jUI=sf=>{const i=Math.min(4,Math.floor(sf));if(i!==jStep){jStep=i;$$('.js').forEach(a=>a.classList.toggle('on',+a.dataset.i===i));$$('#dst button').forEach(b=>b.classList.toggle('on',+b.dataset.i===i));$('#jhint').textContent=i===4?'Move to look around · drag to turn':'Move to turn · drag to spin'}
+let jStep=-1;const jUI=sf=>{const i=Math.min(4,Math.floor(sf));if(i!==jStep){jStep=i;$$('.js').forEach(a=>a.classList.toggle('on',+a.dataset.i===i));$$('#dst button').forEach(b=>b.classList.toggle('on',+b.dataset.i===i));$('#jhint').textContent=i===4?'360° · drag or use ← → to turn':'Move to turn · drag to spin'}
  $$('#dst b').forEach((b,k)=>b.style.width=Math.max(0,Math.min(1,sf-k))*100+'%');JR.classList.toggle('inside',sf>3.95)};
 function canvasTex(W,H,draw){const c=document.createElement('canvas');c.width=W;c.height=H;const x=c.getContext('2d');draw(x,W,H);const t=new THREE.CanvasTexture(c);t.encoding=THREE.sRGBEncoding;t.anisotropy=8;return t}
 const RR=(x,X,Y,w,h,r,f)=>{x.beginPath();x.roundRect(X,Y,w,h,r);x.fillStyle=f;x.fill()},TT=(x,s,X,Y,f,font,al='left')=>{x.fillStyle=f;x.font=font;x.textAlign=al;x.fillText(s,X,Y)};
@@ -1089,8 +1106,9 @@ function initDevices(){const T=THREE,cv=$('#dcv'),stg=$('#stage');
  const ray=new T.Raycaster(),ndc=new T.Vector2();let hovP=null,downX=0,downY=0;
  room.visible=false;
  let W=1,H=1,mob=false;const size=()=>{W=stg.clientWidth;H=stg.clientHeight;mob=W<860;rd.setSize(W,H,false);cam.aspect=W/H;cam.updateProjectionMatrix()};new ResizeObserver(size).observe(stg);size();
- let mx=0,my=0,spin=0,spinV=0,drag=null,look=0;
- stg.addEventListener('pointermove',e=>{const r=stg.getBoundingClientRect();mx=(e.clientX-r.left)/r.width-.5;my=(e.clientY-r.top)/r.height-.5;if(drag){const d=(e.clientX-drag.x)*.008;spinV=d-drag.l;drag.l=d;spin+=spinV}});
+ let mx=0,my=0,spin=0,spinV=0,drag=null,look=0,yaw=0,yawV=0,insNow=0;
+ stg.addEventListener('pointermove',e=>{const r=stg.getBoundingClientRect();mx=(e.clientX-r.left)/r.width-.5;my=(e.clientY-r.top)/r.height-.5;if(drag){const d=(e.clientX-drag.x)*.008;spinV=d-drag.l;drag.l=d;if(insNow>0){yawV=-spinV*1.6;yaw+=yawV}else spin+=spinV}});
+ addEventListener('keydown',e=>{if(insNow<.6)return;if(e.key==='ArrowLeft'){yawV=-.06}else if(e.key==='ArrowRight'){yawV=.06}});
  stg.addEventListener('pointerdown',e=>{drag={x:e.clientX,l:0};downX=e.clientX;downY=e.clientY});
  stg.addEventListener('click',e=>{if(Math.hypot(e.clientX-downX,e.clientY-downY)>6||!hovP)return;const g2=hovP.userData.p.go;if(!g2)return;if(g2[0]==='#'){const el=$(g2);el&&el.scrollIntoView({behavior:reduce?'auto':'smooth'})}else window.open(g2,'_blank','noopener')});addEventListener('pointerup',()=>drag=null);
  const ease=t=>t<.5?4*t*t*t:1-Math.pow(-2*t+2,3)/2;let visible=false,last=performance.now();
@@ -1109,7 +1127,7 @@ function initDevices(){const T=THREE,cv=$('#dcv'),stg=$('#stage');
   let hit=null;if(ie>.6&&!drag){ndc.set(mx*2,-my*2);ray.setFromCamera(ndc,cam);const hs=ray.intersectObjects(panelMeshes,false);if(hs.length)hit=hs[0].object}
   if(hit!==hovP){hovP=hit;stg.style.cursor=hit&&hit.userData.p.go?'pointer':''}
   panelMeshes.forEach(m=>{const tg=m===hovP?.95:1;const sc2=m.scale.x+(tg-m.scale.x)*.12;m.scale.set(sc2,1,sc2);m.userData.lab.scale.set(sc2,1,sc2);m.userData.refl.scale.set(sc2,-1,sc2);m.userData.lab.userData.refl.scale.set(sc2,-1,sc2);m.userData.halo.scale.set(sc2,1,sc2);m.userData.halo.material.color.setScalar(1).lerp(new THREE.Color(m.userData.p.c1||'#8b7bff'),m===hovP?.1:.55)});
-  if(ins>0){look+=((sf-4)*1.6+spin+(calm?0:mx*1.2)-look)*.08}
+  insNow=ins;if(ins>0){if(!drag){yaw+=yawV;yawV*=.95;if(!calm)yaw+=dt*.12}const tgt=Math.max(0,(sf-3.88)/1.12)*Math.PI*2+yaw+(calm?0:mx*.6);look+=(tgt-look)*.1}
   const cz=9.4*(1-ie)+.01*ie,cy=.35;cam.position.set(0,cy,cz);cam.fov=32+38*ie;cam.updateProjectionMatrix();
   if(ins>0){cam.lookAt(Math.sin(look)*10,cy+(calm?0:-my*1.5)*ie,cz-Math.cos(look)*10)}else cam.lookAt(0,.15,0);
   rd.render(sc,cam)};
@@ -1241,6 +1259,10 @@ $('#tpl').addEventListener('submit',async e=>{e.preventDefault();const v=id=>$('
    const del=document.createElement('button');del.type='button';del.className='idel';del.textContent='Delete messages from '+(x.name||'this sender');del.onclick=async()=>{del.disabled=true;try{await d.ref?d.ref.delete():db.doc('inbox/'+d.id).delete()}catch(e){del.disabled=false}};L.append(del)});
   $('#iC').textContent=n+' message'+(n===1?'':'s');if(!n){const e2=document.createElement('p');e2.className='in';e2.textContent='No messages yet.';L.append(e2)}},err=>{clearTimeout(T0);$('#iC').textContent='inbox unavailable'})})();
 
+
+/* credential wall: filter + tilt */
+(()=>{const g=$('#crg');if(!g)return;$$('.crf button').forEach(b=>b.addEventListener('click',()=>{$$('.crf button').forEach(x=>x.classList.toggle('on',x===b));const f=b.dataset.f;g.querySelectorAll('.cr').forEach(c=>c.classList.toggle('off',f!=='all'&&c.dataset.c!==f))}));
+ g.querySelectorAll('.cr').forEach(c=>{c.addEventListener('pointermove',e=>{const r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;c.style.setProperty('--ry',(x*12)+'deg');c.style.setProperty('--rx',(-y*10)+'deg')});c.addEventListener('pointerleave',()=>{c.style.setProperty('--ry','0deg');c.style.setProperty('--rx','0deg')})})})();
 /* tech marquee + settings */
 const TQ=['Python','SQL','Power BI','Looker Studio','Airtable','AWS','LangChain','Pandas','MongoDB','Jenkins','GitHub Actions','Chart.js'];
 $('#tmq').innerHTML=[...TQ,...TQ].map(t=>`<span>${t}</span><i></i>`).join('');
@@ -1329,9 +1351,9 @@ const fine=matchMedia('(hover:hover) and (pointer:fine)').matches;
  g.strokeStyle='rgba(255,0,0,.8)';g.lineWidth=2;g.strokeRect(C-128,C-128,256,256);g.strokeStyle='rgba(0,255,0,.25)';g.lineWidth=10;g.strokeRect(C-128,C-128,256,256);
  const bt=new THREE.CanvasTexture(bc);bt.anisotropy=R.capabilities.getMaxAnisotropy();
  const BW=40;
- const boardM=new THREE.ShaderMaterial({uniforms:{map:{value:bt},uT:{value:0},uRev:{value:0}},
+ const boardM=new THREE.ShaderMaterial({uniforms:{map:{value:bt},uT:{value:0},uRev:{value:0},uLin:{value:0}},
   vertexShader:'varying vec2 vUv;void main(){vUv=uv;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}',
-  fragmentShader:`uniform sampler2D map;uniform float uT,uRev;varying vec2 vUv;
+  fragmentShader:`uniform sampler2D map;uniform float uT,uRev,uLin;varying vec2 vUv;
   float h(vec2 p){return fract(sin(dot(p,vec2(127.1,311.7)))*43758.5453);}
   void main(){vec4 m=texture2D(map,vUv);vec2 p=vUv-.5;float d=length(p)*2.;
    float lit=smoothstep(uRev,uRev-.12,d);
@@ -1345,19 +1367,30 @@ const fine=matchMedia('(hover:hover) and (pointer:fine)').matches;
    vec3 glow=tint*(m.g*.9+m.r*1.6)*(.18+pulse*2.2)*lit;
    glow+=vec3(.75,.85,1.)*(m.r*2.5+m.g)*front*1.4;
    float vig=smoothstep(1.25,.25,d);
-   gl_FragColor=vec4((base+cu+glow)*vig,1.);}`});
+   vec3 oc=(base+cu+glow)*vig;gl_FragColor=vec4(uLin>.5?pow(oc,vec3(2.2)):oc,1.);}`});
  const board=new THREE.Mesh(new THREE.PlaneGeometry(BW,BW).rotateX(-Math.PI/2),boardM);sc.add(board);
 
  /* ---- the chip ---- */
  const rr=(w,h,r)=>{const s2=new THREE.Shape(),x=-w/2,y=-h/2;s2.moveTo(x+r,y);s2.lineTo(x+w-r,y);s2.quadraticCurveTo(x+w,y,x+w,y+r);s2.lineTo(x+w,y+h-r);s2.quadraticCurveTo(x+w,y+h,x+w-r,y+h);s2.lineTo(x+r,y+h);s2.quadraticCurveTo(x,y+h,x,y+h-r);s2.lineTo(x,y+r);s2.quadraticCurveTo(x,y,x+r,y);return s2};
  const slab=(w,r,dp,bv)=>{const ge=new THREE.ExtrudeGeometry(rr(w-bv*2,w-bv*2,r),{depth:dp,bevelEnabled:true,bevelThickness:bv,bevelSize:bv,bevelSegments:5,curveSegments:10});ge.rotateX(-Math.PI/2);return ge};
  const chip=new THREE.Group();sc.add(chip);
- const subM=new THREE.MeshStandardMaterial({color:0x0b0d14,roughness:.6,metalness:.3,envMapIntensity:.3});
+ {const capG=new THREE.BoxGeometry(.22,.09,.11),icG=new THREE.BoxGeometry(.9,.14,.65),capM2=new THREE.MeshStandardMaterial({color:0x4a3720,roughness:.5,metalness:.15}),icM=new THREE.MeshStandardMaterial({color:0x08090b,roughness:.55,metalness:.3}),endM=new THREE.MeshStandardMaterial({color:0x8a8f99,metalness:1,roughness:.3});
+  const NC=90,caps=new THREE.InstancedMesh(capG,capM2,NC),ends=new THREE.InstancedMesh(new THREE.BoxGeometry(.045,.1,.12),endM,NC*2),o=new THREE.Object3D();let ei=0;
+  for(let i=0;i<NC;i++){let x2,z2;do{x2=(rnd()-.5)*22;z2=(rnd()-.5)*22}while(Math.hypot(x2,z2)<3.4);const ry=rnd()<.5?0:Math.PI/2;o.position.set(x2,.045,z2);o.rotation.set(0,ry,0);o.updateMatrix();caps.setMatrixAt(i,o.matrix);
+   [-1,1].forEach(sg=>{o.position.set(x2+Math.cos(ry)*.11*sg,.05,z2-Math.sin(ry)*.11*sg);o.updateMatrix();ends.setMatrixAt(ei++,o.matrix)})}
+  sc.add(caps,ends);const NI=12,ics=new THREE.InstancedMesh(icG,icM,NI);for(let i=0;i<NI;i++){let x2,z2;do{x2=(rnd()-.5)*20;z2=(rnd()-.5)*20}while(Math.hypot(x2,z2)<4.2);o.position.set(x2,.07,z2);o.rotation.set(0,rnd()<.5?0:Math.PI/2,0);o.updateMatrix();ics.setMatrixAt(i,o.matrix)}sc.add(ics)}
+ const mkC=(w,h,f)=>{const c=document.createElement('canvas');c.width=w;c.height=h;f(c.getContext('2d'),w,h);const t=new THREE.CanvasTexture(c);t.anisotropy=8;return t};
+ const subT=mkC(1024,1024,(x,W,H)=>{x.fillStyle='#0c1712';x.fillRect(0,0,W,H);for(let i=0;i<9000;i++){x.fillStyle=`rgba(${20+rnd()*30|0},${40+rnd()*40|0},${30+rnd()*30|0},.25)`;x.fillRect(rnd()*W,rnd()*H,2,2)}
+  x.fillStyle='#c9a24a';const pad=(px,py,w,h)=>x.fillRect(px,py,w,h);for(let k=0;k<44;k++){const o=60+k*20.5;pad(o,18,9,26);pad(o,H-44,9,26);pad(18,o,26,9);pad(W-44,o,26,9)}
+  x.strokeStyle='rgba(201,162,74,.55)';x.lineWidth=2;for(let k=0;k<60;k++){const a=rnd()*W,b=rnd()*H;x.beginPath();x.moveTo(a,b);x.lineTo(a+(rnd()-.5)*160,b);x.lineTo(a+(rnd()-.5)*160,b+(rnd()-.5)*160);x.stroke()}
+  x.fillStyle='rgba(201,162,74,.9)';for(let k=0;k<300;k++){x.beginPath();x.arc(120+rnd()*(W-240),120+rnd()*(H-240),2.2,0,7);x.fill()}});subT.encoding=THREE.sRGBEncoding;
+ const brT=mkC(512,512,(x,W,H)=>{x.fillStyle='#808080';x.fillRect(0,0,W,H);for(let i=0;i<2600;i++){const y=rnd()*H,g=110+rnd()*90|0;x.strokeStyle=`rgba(${g},${g},${g},${.25+rnd()*.35})`;x.lineWidth=rnd()*1.3;x.beginPath();x.moveTo(0,y);x.lineTo(W,y+(rnd()-.5)*2);x.stroke()}});
+ const subM=new THREE.MeshStandardMaterial({color:0xffffff,map:subT,roughness:.55,metalness:.35,envMapIntensity:.5});
  const sub=new THREE.Mesh(slab(4.6,.18,.12,.03),subM);sub.position.y=.05;chip.add(sub);
- const hsM=new THREE.MeshStandardMaterial({color:0x15181f,roughness:.3,metalness:.9,envMapIntensity:.38});
+ const hsM=new THREE.MeshPhysicalMaterial({color:0x1c1e24,roughness:.4,roughnessMap:brT,metalness:1,bumpMap:brT,bumpScale:.0025,clearcoat:.3,clearcoatRoughness:.3,envMapIntensity:.42});
  const hs=new THREE.Mesh(slab(3.5,.22,.2,.06),hsM);hs.position.y=.2;chip.add(hs);
  // pins
- const pinM=new THREE.MeshStandardMaterial({color:0xd6defa,metalness:1,roughness:.28,emissive:0x5a7dff,emissiveIntensity:0});
+ const pinM=new THREE.MeshStandardMaterial({color:0xd8b065,metalness:1,roughness:.22,emissive:0x5a7dff,emissiveIntensity:0});
  const NP=24,pins=new THREE.InstancedMesh(new THREE.BoxGeometry(.075,.045,.42),pinM,NP*4),mt=new THREE.Object3D();let pi=0;
  D.forEach(([dx,dy])=>{for(let i=0;i<NP;i++){const o=(i-(NP-1)/2)*(4.1/NP);mt.position.set(dx*2.38+(-dy)*o,.04,dy*2.38+dx*o);mt.rotation.set(0,dx?Math.PI/2:0,0);mt.updateMatrix();pins.setMatrixAt(pi++,mt.matrix)}});chip.add(pins);
  // tiny capacitors on the substrate
@@ -1414,15 +1447,22 @@ const fine=matchMedia('(hover:hover) and (pointer:fine)').matches;
  const doSkip=()=>{const t=(performance.now()-t0)/1000;if(t<OPEN-.1)skip=OPEN-.1-t};
  $('#iskip').addEventListener('click',e=>{e.stopPropagation();doSkip()});I.addEventListener('click',doSkip);
  const kd=e=>{if(e.key==='Escape'||e.key==='Enter'||e.key===' ')doSkip()};addEventListener('keydown',kd);
- const rs=()=>{R.setSize(innerWidth,innerHeight,false);cam.aspect=innerWidth/innerHeight;cam.fov=cam.aspect<1?56:36;cam.updateProjectionMatrix()};addEventListener('resize',rs);
+ let cmp=null,blm=null,dof=null,fin=null;
+ if(THREE.EffectComposer&&THREE.RenderPass&&THREE.UnrealBloomPass&&THREE.ShaderPass){try{cmp=new THREE.EffectComposer(R);cmp.addPass(new THREE.RenderPass(sc,cam));
+  if(THREE.BokehPass&&innerWidth>700){dof=new THREE.BokehPass(sc,cam,{focus:9,aperture:.0016,maxblur:.007,width:innerWidth,height:innerHeight});cmp.addPass(dof)}
+  blm=new THREE.UnrealBloomPass(new THREE.Vector2(innerWidth,innerHeight),.62,.45,.82);cmp.addPass(blm);
+  fin=new THREE.ShaderPass({uniforms:{tDiffuse:{value:null},t:{value:0},ex:{value:.92}},vertexShader:'varying vec2 vUv;void main(){vUv=uv;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}',
+   fragmentShader:'uniform sampler2D tDiffuse;uniform float t,ex;varying vec2 vUv;vec3 aces(vec3 x){return clamp((x*(2.51*x+.03))/(x*(2.43*x+.59)+.14),0.,1.);}float h(vec2 p){return fract(sin(dot(p,vec2(12.9898,78.233))+t)*43758.5453);}void main(){vec2 d=(vUv-.5)*.0018;vec3 c=vec3(texture2D(tDiffuse,vUv+d).r,texture2D(tDiffuse,vUv).g,texture2D(tDiffuse,vUv-d).b);c=aces(c*ex);c=pow(c,vec3(1./2.2));float v=smoothstep(1.15,.35,length(vUv-.5)*1.25);c*=mix(.55,1.,v);c+=(h(vUv*999.)-.5)*.035;gl_FragColor=vec4(c,1.);}'});cmp.addPass(fin);
+  boardM.uniforms.uLin.value=1;R.toneMapping=THREE.NoToneMapping}catch(e){cmp=null;boardM.uniforms.uLin.value=0}}
+ const rs=()=>{R.setSize(innerWidth,innerHeight,false);if(cmp){cmp.setSize(innerWidth,innerHeight)}cam.aspect=innerWidth/innerHeight;cam.fov=cam.aspect<1?56:36;cam.updateProjectionMatrix()};addEventListener('resize',rs);
  const far=()=>cam.aspect<1?1.45:1;
  function frame(now){const t=(now-t0)/1000+skip;
   // chip lands
   const land=ob((t-.25)/1.15);chip.position.y=lerp(3.2,0,land);chip.rotation.y=lerp(-.7,0,eo((t-.25)/1.3));chip.visible=t>.2;
   // power-on
   boardM.uniforms.uT.value=t;boardM.uniforms.uRev.value=lerp(0,1.55,eo((t-1.05)/1.9));
-  pinM.emissiveIntensity=eo((t-1.0)/.5)*1.6*(1+.15*Math.sin(t*6));
-  haloM.opacity=eo((t-1.0)/1.0)*.55;bokM.opacity=eo((t-.6)/1.6)*.55;
+  pinM.emissiveIntensity=eo((t-1.0)/.5)*.55*(1+.15*Math.sin(t*6));
+  haloM.opacity=eo((t-1.0)/1.0)*.28;bokM.opacity=eo((t-.6)/1.6)*.55;
   l1.intensity=l2.intensity=eo((t-1.1)/.8)*2.2;
   logoM.emissiveIntensity=eo((t-1.75)/.8)*.75;swM.uniforms.uS.value=lerp(-.6,2.4,cl((t-2.05)/.9));
   bp.forEach((v,i)=>{if(i%3===1)bp[i]=v+Math.sin(t*.5+i)*.0015});bg.attributes.position.needsUpdate=true;bok.rotation.y=t*.02;
@@ -1437,7 +1477,7 @@ const fine=matchMedia('(hover:hover) and (pointer:fine)').matches;
   const lab=sname+(pc<100?'  '+String(pc).padStart(3,' ')+'%':'');if(lab!==last){st.textContent=lab;last=lab}
   // open the site through the chip
   if(t>=OPEN){const m=Math.hypot(innerWidth,innerHeight)*.55+90,r=Math.pow(cl((t-OPEN)/(END-OPEN)),2.2)*m;I.style.setProperty('--r',r+'px')}
-  R.render(sc,cam);
+  if(cmp){fin.uniforms.t.value=t;if(dof)dof.uniforms.focus.value=cam.position.distanceTo(chip.position);cmp.render()}else R.render(sc,cam);
   if(t>=END){finish();return}
   raf=requestAnimationFrame(frame)}
  rs();raf=requestAnimationFrame(n=>{t0=n;frame(n)});
