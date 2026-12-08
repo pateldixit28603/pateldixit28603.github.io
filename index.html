@@ -53,6 +53,11 @@ html{scroll-padding-top:90px;scroll-behavior:smooth}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 
 :focus-visible{outline:2.5px solid var(--blue);outline-offset:3px;border-radius:6px}
+
+.egg{position:fixed;left:50%;bottom:28px;transform:translate(-50%,30px);z-index:420;background:var(--ink);color:var(--bg);padding:12px 20px;border-radius:99px;font-size:13px;opacity:0;pointer-events:none;transition:opacity .4s,transform .5s cubic-bezier(.2,.75,.2,1);box-shadow:0 20px 50px -20px #0008}
+.egg.on{opacity:1;transform:translate(-50%,0)}
+#conf{position:fixed;inset:0;z-index:410;pointer-events:none}
+.psst{opacity:.55}@media(hover:none){.psst{display:none}}
 </style>
 <style>
 /* round 3: intro, cursor, glare, tilt, reveal, glass orbs, lab */
@@ -1000,7 +1005,8 @@ footer{padding:clamp(60px,8vw,110px) max(5vw,18px) 30px}
       <div class="stars" id="stars" role="group" aria-label="Rate the site"></div></div>
   </div>
   <div class="fstrip"><u></u><span>Built and maintained by <b>Dixit Patel</b> — from raw data to a product people use.</span></div>
-  <div class="fb mono"><span>© 2026 Dixit Jayesh Patel</span><span>Built in New York</span></div>
+  <div class="fb mono"><span>© 2026 Dixit Jayesh Patel</span><span class="psst">psst… type “hire”</span><span id="nyc">Built in New York</span></div>
+<div class="egg mono" id="egg" role="status" aria-live="polite"></div>
 </div></footer>
 <div class="prog glass" style="border-radius:50%" aria-hidden="true"><svg viewBox="0 0 62 62"><circle cx="31" cy="31" r="26" fill="none" stroke="var(--line)" stroke-width="3"/><circle id="pr" cx="31" cy="31" r="26" fill="none" stroke="var(--blue)" stroke-width="3" stroke-linecap="round" stroke-dasharray="163.4" stroke-dashoffset="163.4"/></svg><span id="pd">0°</span></div>
 <div class="cmd" id="cmd" role="dialog" aria-modal="true" aria-label="Command menu"><div class="cbox glass"><input id="cq" placeholder="Jump to…" aria-label="Search sections"><ul id="cl"></ul></div></div>
@@ -1543,6 +1549,18 @@ dial.addEventListener('click',()=>goT(tg+1));
   if(!reduce){const r=m.getBoundingClientRect();if(r.bottom>0&&r.top<innerHeight){const p=(r.top+r.height/2-innerHeight/2)/innerHeight;fs.forEach((f,i)=>f.style.setProperty('--py',(p*(i?-26:-40)).toFixed(1)+'px'))}}
   requestAnimationFrame(lp)})(performance.now());
 })();
+
+/* NYC clock + "hire" easter egg */
+{const el=$('#nyc');const tick=()=>{try{el.textContent='Built in New York · '+new Intl.DateTimeFormat('en-US',{timeZone:'America/New_York',hour:'numeric',minute:'2-digit'}).format(new Date())+' ET'}catch(e){}};tick();setInterval(tick,30000);
+ let buf='';const egg=$('#egg');
+ const party=msg=>{egg.textContent=msg;egg.classList.add('on');setTimeout(()=>egg.classList.remove('on'),3600);if(reduce)return;
+  const cv=document.createElement('canvas');cv.id='conf';document.body.appendChild(cv);const x=cv.getContext('2d'),D=Math.min(devicePixelRatio||1,2);cv.width=innerWidth*D;cv.height=innerHeight*D;x.scale(D,D);
+  const C=['#5b7bff','#a46bff','#ff7ad9','#4fd1c5','#ffd166'],P=[...Array(160)].map(()=>({x:innerWidth/2+(Math.random()-.5)*200,y:innerHeight*.75,vx:(Math.random()-.5)*16,vy:-8-Math.random()*13,r:Math.random()*6.28,vr:(Math.random()-.5)*.4,w:5+Math.random()*7,h:3+Math.random()*5,c:C[Math.random()*5|0]}));let f=0;
+  (function lp(){x.clearRect(0,0,innerWidth,innerHeight);P.forEach(p=>{p.vy+=.35;p.vx*=.99;p.x+=p.vx;p.y+=p.vy;p.r+=p.vr;x.save();x.translate(p.x,p.y);x.rotate(p.r);x.fillStyle=p.c;x.fillRect(-p.w/2,-p.h/2,p.w,p.h);x.restore()});if(++f<220)requestAnimationFrame(lp);else cv.remove()})()};
+ addEventListener('keydown',e=>{if(e.target.closest&&e.target.closest('input,textarea,select'))return;if(e.key.length!==1)return;buf=(buf+e.key.toLowerCase()).slice(-8);
+  if(buf.endsWith('hire'))party('You found it. Dixit is open to Data Analyst roles — dixit2862003@gmail.com');
+  else if(buf.endsWith('dixit'))party('Hi! Thanks for exploring the site.')});
+ window.__party=party}
 /* archive */
 const AR=[['Data','Downstream: Dam Risk Platform','16,323 high-hazard dams; ZIP search, 0–100 screening score, downstream river tracing.','https://claude.ai/artifact/8U2CQCHc9m6f9KKKnV4srr'],['Data','Step-Free Reachability','17,556 journeys, 133 stations, 5 chokepoints; outage archive every 15 min.','https://pateldixit28603.github.io/nyc-subway-step-free-reachability/'],['Data','Aspire High Data System','Airtable + Looker Studio + Power BI across seven program streams.'],['BI','Credit Card Dashboard','SQL to Power BI; 28.8% weekly revenue growth insight.'],['AI','QuickQuest','LangChain RAG over PDF knowledge bases with OpenAI and a vector DB.'],['AI','Prajna AI Search','Open-source AI answer engine with sources.','https://prajna-ai-search.onrender.com'],['AI','CaterPal Assistant','Hackathon build: OpenAI catering chatbot, demoed live at Pace University.','https://github.com/pateldixit28603/Caterpal-Technology-Ai-Bot'],['Web','Aspire High Website','Public site and staff portal on GitHub Pages.','https://pateldixit28603.github.io/aspire-high'],['Coursework','CampusKart','Full-stack marketplace; Jenkins CI/CD on AWS EC2.'],['ML','Stock Forecasting','50,000+ records; regression models at 70–75% accuracy.']];
 const AC=['All','Data','BI','AI','Web','ML','Coursework'];let ac='All';
